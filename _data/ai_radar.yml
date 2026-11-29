@@ -1,4 +1,4 @@
-generated_at: "2026-11-28T04:45:35+00:00"
+generated_at: "2026-11-29T03:47:12+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -11,30 +11,11 @@ sources:
     url: ""
     signal: "Threads, X, Discord, newsletters, private notes"
 candidates:
-  - name: "nexu-io/opengame"
-    source: "github"
-    url: "https://github.com/nexu-io/opengame"
-    summary: "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game st..."
-    reason: "new repo, topic:mcp, created within 7d, stars:2401"
-    category: "open-source/fresh"
-    tags:
-      - "agent-skills"
-      - "ai-agents"
-      - "ai-game-generator"
-      - "claude-code"
-      - "codex"
-      - "deepseek"
-      - "deepseek-harness"
-      - "dsh"
-    stars: 2401
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-11-28"
   - name: "alesha-pro/llm.asm"
     source: "github"
     url: "https://github.com/alesha-pro/llm.asm"
     summary: "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero lib..."
-    reason: "new repo, topic:llm, created within 7d, stars:2301"
+    reason: "new repo, topic:llm, created within 7d, stars:3075"
     category: "open-source/fresh"
     tags:
       - "assembly"
@@ -45,34 +26,34 @@ candidates:
       - "nasm"
       - "osdev"
       - "qwen"
-    stars: 2301
+    stars: 3075
     score: 90
     verdict: "Watch"
-    captured_at: "2026-11-28"
-  - name: "erkamyaman/safe-anything"
+    captured_at: "2026-11-29"
+  - name: "nexu-io/opengame"
     source: "github"
-    url: "https://github.com/erkamyaman/safe-anything"
-    summary: "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups."
-    reason: "new repo, topic:mcp, created within 7d, stars:836"
+    url: "https://github.com/nexu-io/opengame"
+    summary: "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game st..."
+    reason: "new repo, topic:mcp, created within 7d, stars:3030"
     category: "open-source/fresh"
     tags:
+      - "agent-skills"
       - "ai-agents"
+      - "ai-game-generator"
       - "claude-code"
-      - "claude-code-plugin"
-      - "cli"
       - "codex"
-      - "cursor"
-      - "devsecops"
-      - "mcp"
-    stars: 836
-    score: 88
+      - "deepseek"
+      - "deepseek-harness"
+      - "dsh"
+    stars: 3030
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
   - name: "gary23w/f-ck_data_brokers"
     source: "github"
     url: "https://github.com/gary23w/f-ck_data_brokers"
-    summary: "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
-    reason: "new repo, topic:mcp, created within 7d, stars:787"
+    summary: "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
+    reason: "new repo, topic:mcp, created within 7d, stars:1415"
     category: "open-source/fresh"
     tags:
       - "ccpa"
@@ -83,15 +64,15 @@ candidates:
       - "lgpd"
       - "mcp"
       - "mcp-server"
-    stars: 787
-    score: 86
+    stars: 1415
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
   - name: "chanke17/KuroCat"
     source: "github"
     url: "https://github.com/chanke17/KuroCat"
     summary: "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊..."
-    reason: "new repo, topic:mcp, created within 7d, stars:773"
+    reason: "new repo, topic:mcp, created within 7d, stars:823"
     category: "open-source/fresh"
     tags:
       - "bongo-cat"
@@ -102,15 +83,15 @@ candidates:
       - "drawing-tablet"
       - "kurocat"
       - "linux"
-    stars: 773
-    score: 85
+    stars: 823
+    score: 87
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
   - name: "LLM agents work for their parent companies, not for you"
     source: "hacker-news"
     url: "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"
     summary: "LLM agents work for their parent companies, not for you"
-    reason: "query:LLM agent, points:1032, comments:415"
+    reason: "query:LLM agent, points:1033, comments:416"
     category: "discussion"
     tags:
       - "llm"
@@ -118,12 +99,12 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
   - name: "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email"
     source: "hacker-news"
     url: "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
     summary: "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email"
-    reason: "query:MCP server, points:420, comments:333"
+    reason: "query:MCP server, points:422, comments:334"
     category: "discussion"
     tags:
       - "mcp"
@@ -131,31 +112,31 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-11-28"
-  - name: "morluto/rea"
+    captured_at: "2026-11-29"
+  - name: "sol1560/Captae"
     source: "github"
-    url: "https://github.com/morluto/rea"
-    summary: "Reverse engineer anything with agents, from app behavior down to native binaries."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:481305"
-    category: "open-source/updated"
+    url: "https://github.com/sol1560/Captae"
+    summary: "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+    reason: "new repo, topic:mcp, created within 7d, stars:744"
+    category: "open-source/fresh"
     tags:
-      - "agent-skills"
-      - "ai"
-      - "android"
-      - "claude-code"
-      - "cli"
-      - "cpp"
-      - "dsh-plugin"
-      - "html"
-    stars: 481305
-    score: 75
+      - "browser-extension"
+      - "downloader"
+      - "mcp"
+      - "media-library"
+      - "rust"
+      - "tauri"
+      - "video-downloader"
+      - "yt-dlp"
+    stars: 744
+    score: 84
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:266623"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:266810"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -166,15 +147,53 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 266623
+    stars: 266810
     score: 75
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
+  - name: "langgenius/dify"
+    source: "github"
+    url: "https://github.com/langgenius/dify"
+    summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:162068"
+    category: "open-source/updated"
+    tags:
+      - "agent"
+      - "agentic-ai"
+      - "agentic-framework"
+      - "agentic-workflow"
+      - "ai"
+      - "automation"
+      - "claude"
+      - "deepseek"
+    stars: 162068
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-11-29"
+  - name: "farion1231/cc-switch"
+    source: "github"
+    url: "https://github.com/farion1231/cc-switch"
+    summary: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:157842"
+    category: "open-source/updated"
+    tags:
+      - "ai-tools"
+      - "claude-code"
+      - "codex"
+      - "deepseek-harness"
+      - "desktop-app"
+      - "grok"
+      - "grokbuild"
+      - "hermes"
+    stars: 157842
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-11-29"
   - name: "langflow-ai/langflow"
     source: "github"
     url: "https://github.com/langflow-ai/langflow"
     summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:156991"
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157012"
     category: "open-source/updated"
     tags:
       - "agents"
@@ -183,48 +202,29 @@ candidates:
       - "large-language-models"
       - "multiagent"
       - "react-flow"
-    stars: 156991
+    stars: 157012
     score: 75
     verdict: "Watch"
-    captured_at: "2026-11-28"
-  - name: "Graphify-Labs/graphify"
+    captured_at: "2026-11-29"
+  - name: "thedotmack/claude-mem"
     source: "github"
-    url: "https://github.com/Graphify-Labs/graphify"
-    summary: "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deter..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:154319"
+    url: "https://github.com/thedotmack/claude-mem"
+    summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
+    reason: "major repo update, topic:rag, pushed within 7d, stars:120466"
     category: "open-source/updated"
     tags:
-      - "ai-agents"
-      - "antigravity"
-      - "ast"
-      - "claude-code"
-      - "code-analysis"
-      - "code-search"
-      - "codex"
-      - "cursor"
-    stars: 154319
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-11-28"
-  - name: "langchain-ai/langchain"
-    source: "github"
-    url: "https://github.com/langchain-ai/langchain"
-    summary: "The agent engineering platform."
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:150090"
-    category: "open-source/updated"
-    tags:
-      - "agents"
       - "ai"
       - "ai-agents"
+      - "ai-memory"
       - "anthropic"
-      - "chatgpt"
-      - "deepagents"
-      - "enterprise"
-      - "framework"
-    stars: 150090
+      - "artificial-intelligence"
+      - "chromadb"
+      - "claude"
+      - "claude-agent-sdk"
+    stars: 120466
     score: 75
     verdict: "Watch"
-    captured_at: "2026-11-28"
+    captured_at: "2026-11-29"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

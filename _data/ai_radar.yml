@@ -1,4 +1,4 @@
-generated_at: "2026-12-05T04:27:18+00:00"
+generated_at: "2026-12-06T04:00:30+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/wrong-nebula/forma"
     summary: "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
-    reason: "new repo, topic:mcp, created within 7d, stars:7984"
+    reason: "new repo, topic:mcp, created within 7d, stars:10023"
     category: "open-source/fresh"
     tags:
       - "3d"
@@ -26,15 +26,53 @@ candidates:
       - "mcp"
       - "rust"
       - "step"
-    stars: 7984
+    stars: 10023
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
+  - name: "rinbayconra1977/mit-institute-free-ai-api"
+    source: "github"
+    url: "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    summary: "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever."
+    reason: "new repo, topic:llm, created within 7d, stars:1120"
+    category: "open-source/fresh"
+    tags:
+      - "ai-api"
+      - "ai-models"
+      - "api-gateway"
+      - "artificial-intelligence"
+      - "chatbot"
+      - "claude"
+      - "developer-tools"
+      - "free-ai"
+    stars: 1120
+    score: 90
+    verdict: "Watch"
+    captured_at: "2026-12-06"
+  - name: "okimesem1983/blender-ai-mcp-addon"
+    source: "github"
+    url: "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    summary: "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for..."
+    reason: "new repo, topic:llm, created within 7d, stars:1108"
+    category: "open-source/fresh"
+    tags:
+      - "ai-agents"
+      - "ai-assistant"
+      - "blender"
+      - "blender-addon"
+      - "blender-ai"
+      - "blender-automation"
+      - "blender-mcp"
+      - "blender-plugin"
+    stars: 1108
+    score: 90
+    verdict: "Watch"
+    captured_at: "2026-12-06"
   - name: "sarvarbekabdupattoyev/dictator-win"
     source: "github"
     url: "https://github.com/sarvarbekabdupattoyev/dictator-win"
     summary: "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:752"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:759"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -42,15 +80,15 @@ candidates:
       - "telegram"
       - "whisper"
       - "windows"
-    stars: 752
+    stars: 759
     score: 85
     verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
   - name: "I quit big tech to build with AI"
     source: "hacker-news"
     url: "https://drawsolve.com/blog/building-with-ai"
     summary: "I quit big tech to build with AI"
-    reason: "query:LLM agent, points:844, comments:462"
+    reason: "query:LLM agent, points:871, comments:483"
     category: "discussion"
     tags:
       - "llm"
@@ -58,12 +96,12 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
-    summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/GkcryMnJDM"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:489711"
+    summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:490616"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -74,15 +112,15 @@ candidates:
       - "cpp"
       - "dsh-plugin"
       - "html"
-    stars: 489711
+    stars: 490616
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:268396"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:268578"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -93,15 +131,34 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 268396
+    stars: 268578
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
+  - name: "langgenius/dify"
+    source: "github"
+    url: "https://github.com/langgenius/dify"
+    summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:162483"
+    category: "open-source/updated"
+    tags:
+      - "agent"
+      - "agentic-ai"
+      - "agentic-framework"
+      - "agentic-workflow"
+      - "ai"
+      - "automation"
+      - "claude"
+      - "deepseek"
+    stars: 162483
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-06"
   - name: "open-webui/open-webui"
     source: "github"
     url: "https://github.com/open-webui/open-webui"
     summary: "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    reason: "major repo update, topic:rag, pushed within 7d, stars:160253"
+    reason: "major repo update, topic:rag, pushed within 7d, stars:160331"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -112,15 +169,15 @@ candidates:
       - "mcp"
       - "ollama"
       - "ollama-webui"
-    stars: 160253
+    stars: 160331
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
   - name: "langflow-ai/langflow"
     source: "github"
     url: "https://github.com/langflow-ai/langflow"
     summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157101"
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157114"
     category: "open-source/updated"
     tags:
       - "agents"
@@ -129,105 +186,48 @@ candidates:
       - "large-language-models"
       - "multiagent"
       - "react-flow"
-    stars: 157101
+    stars: 157114
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-05"
-  - name: "paperclipai/paperclip"
+    captured_at: "2026-12-06"
+  - name: "heygen-com/hyperframes"
     source: "github"
-    url: "https://github.com/paperclipai/paperclip"
-    summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:119544"
+    url: "https://github.com/heygen-com/hyperframes"
+    summary: "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:96294"
     category: "open-source/updated"
     tags:
-      - "acpx"
-      - "agent-orchestration"
       - "agent-skills"
-      - "agentic-ai"
-      - "ai-agents"
-      - "ai-engineering"
-      - "ai-governance"
-      - "ai-tools"
-    stars: 119544
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-05"
-  - name: "rasbt/LLMs-from-scratch"
-    source: "github"
-    url: "https://github.com/rasbt/LLMs-from-scratch"
-    summary: "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step"
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:109564"
-    category: "open-source/updated"
-    tags:
       - "ai"
-      - "artificial-intelligence"
-      - "attention-mechanism"
-      - "deep-learning"
-      - "finetuning"
-      - "from-scratch"
-      - "generative-ai"
-      - "gpt"
-    stars: 109564
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-05"
-  - name: "tt-a1i/archify"
-    source: "github"
-    url: "https://github.com/tt-a1i/archify"
-    summary: "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Cl..."
-    reason: "major repo update, topic:llm, pushed within 7d, stars:103410"
-    category: "open-source/updated"
-    tags:
-      - "agent-skills"
       - "ai-agents"
-      - "architecture-diagram"
+      - "ai-video"
+      - "ai-video-editor"
+      - "animation"
       - "claude-code"
-      - "claude-skills"
-      - "code-analysis"
-      - "codex"
-      - "coding-agents"
-    stars: 103410
+      - "ffmpeg"
+    stars: 96294
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-05"
-  - name: "koala73/worldmonitor"
+    captured_at: "2026-12-06"
+  - name: "headroomlabs-ai/headroom"
     source: "github"
-    url: "https://github.com/koala73/worldmonitor"
-    summary: "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:91497"
+    url: "https://github.com/headroomlabs-ai/headroom"
+    summary: "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:81574"
     category: "open-source/updated"
     tags:
       - "agent"
       - "ai"
-      - "dashboard"
-      - "gemini-cli-extension"
-      - "geopolitics"
-      - "mcp"
-      - "mcp-server"
-      - "monitoring"
-    stars: 91497
+      - "anthropic"
+      - "claude-code"
+      - "compression"
+      - "context-engineering"
+      - "context-window"
+      - "cursor"
+    stars: 81574
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-05"
-  - name: "lobehub/lobehub"
-    source: "github"
-    url: "https://github.com/lobehub/lobehub"
-    summary: "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:86442"
-    category: "open-source/updated"
-    tags:
-      - "agent"
-      - "agent-collaboration"
-      - "agent-harness"
-      - "loop-engineering"
-      - "mcp"
-      - "personal-assistant"
-      - "proactive-agent"
-      - "skills"
-    stars: 86442
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-05"
+    captured_at: "2026-12-06"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

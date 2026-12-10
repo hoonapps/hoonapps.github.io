@@ -1,4 +1,4 @@
-generated_at: "2026-12-09T07:43:15+00:00"
+generated_at: "2026-12-10T11:19:42+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/HKUDS/Game-Anything"
     summary: "Game-Anything: Play Games. Learn Anything"
-    reason: "new repo, topic:llm, created within 7d, stars:3765"
+    reason: "new repo, topic:llm, created within 7d, stars:5528"
     category: "open-source/fresh"
     tags:
       - "agentic-ai"
@@ -26,34 +26,15 @@ candidates:
       - "game-development"
       - "game-generation"
       - "llm"
-    stars: 3765
+    stars: 5528
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-09"
-  - name: "EL4CTEO/rust-blender-mcp"
-    source: "github"
-    url: "https://github.com/EL4CTEO/rust-blender-mcp"
-    summary: "Blender MCP, in Rust. 20x faster tool calls."
-    reason: "new repo, topic:llm, created within 7d, stars:1058"
-    category: "open-source/fresh"
-    tags:
-      - "3d"
-      - "3d-modeling"
-      - "ai-agents"
-      - "blender"
-      - "blender-addon"
-      - "claude"
-      - "claude-code"
-      - "gamedev"
-    stars: 1058
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-09"
+    captured_at: "2026-12-10"
   - name: "liebridunin1973/meshmuse"
     source: "github"
     url: "https://github.com/liebridunin1973/meshmuse"
     summary: "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
-    reason: "new repo, topic:llm, created within 7d, stars:825"
+    reason: "new repo, topic:llm, created within 7d, stars:1422"
     category: "open-source/fresh"
     tags:
       - "3d-modeling"
@@ -64,47 +45,34 @@ candidates:
       - "blender-addon"
       - "blender-extension"
       - "creative-tools"
-    stars: 825
-    score: 88
+    stars: 1422
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-09"
-  - name: "sarvarbekabdupattoyev/dictator-win"
+    captured_at: "2026-12-10"
+  - name: "Misakago/langcore-live2d-studio"
     source: "github"
-    url: "https://github.com/sarvarbekabdupattoyev/dictator-win"
-    summary: "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:821"
+    url: "https://github.com/Misakago/langcore-live2d-studio"
+    summary: "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:1060"
     category: "open-source/fresh"
     tags:
-      - "agent-memory"
+      - "2d-animation"
+      - "agent-skills"
       - "ai-agent"
-      - "computer-use"
-      - "desktop-automation"
-      - "dictation"
-      - "docker"
-      - "hermes-agent"
-      - "mcp"
-    stars: 821
-    score: 87
+      - "anime"
+      - "arkit"
+      - "avatar"
+      - "cloudflare-workers"
+      - "face-tracking"
+    stars: 1060
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-09"
-  - name: "I quit big tech to build with AI"
-    source: "hacker-news"
-    url: "https://drawsolve.com/blog/building-with-ai"
-    summary: "I quit big tech to build with AI"
-    reason: "query:LLM agent, points:890, comments:500"
-    category: "discussion"
-    tags:
-      - "llm"
-      - "agent"
-    stars: 0
-    score: 85
-    verdict: "Watch"
-    captured_at: "2026-12-09"
+    captured_at: "2026-12-10"
   - name: "aporiafox/AI-Xue"
     source: "github"
     url: "https://github.com/aporiafox/AI-Xue"
     summary: "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text C..."
-    reason: "new repo, topic:llm, created within 7d, stars:741"
+    reason: "new repo, topic:llm, created within 7d, stars:796"
     category: "open-source/fresh"
     tags:
       - "ai"
@@ -114,15 +82,46 @@ candidates:
       - "llm"
       - "textbook"
       - "typst"
-    stars: 741
-    score: 84
+    stars: 796
+    score: 86
     verdict: "Watch"
-    captured_at: "2026-12-09"
+    captured_at: "2026-12-10"
+  - name: "NVlabs/nanolize"
+    source: "github"
+    url: "https://github.com/NVlabs/nanolize"
+    summary: "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD"
+    reason: "new repo, topic:llm, created within 7d, stars:766"
+    category: "open-source/fresh"
+    tags:
+      - "ai-agents"
+      - "claude-code"
+      - "codex"
+      - "coding-agents"
+      - "llm"
+      - "mcp"
+      - "token-efficiency"
+    stars: 766
+    score: 85
+    verdict: "Watch"
+    captured_at: "2026-12-10"
+  - name: "I quit big tech to build with AI"
+    source: "hacker-news"
+    url: "https://drawsolve.com/blog/building-with-ai"
+    summary: "I quit big tech to build with AI"
+    reason: "query:LLM agent, points:890, comments:501"
+    category: "discussion"
+    tags:
+      - "llm"
+      - "agent"
+    stars: 0
+    score: 85
+    verdict: "Watch"
+    captured_at: "2026-12-10"
   - name: "onuncapca1973/patchmind-free-api-for-blender"
     source: "github"
     url: "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
     summary: "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
-    reason: "new repo, topic:generative-ai, created within 7d, stars:696"
+    reason: "new repo, topic:generative-ai, created within 7d, stars:714"
     category: "open-source/fresh"
     tags:
       - "3d-modeling"
@@ -133,33 +132,34 @@ candidates:
       - "blender"
       - "blender-addon"
       - "blender-extension"
-    stars: 696
-    score: 82
+    stars: 714
+    score: 83
     verdict: "Watch"
-    captured_at: "2026-12-09"
-  - name: "NVlabs/nanolize"
+    captured_at: "2026-12-10"
+  - name: "erkamyaman/sleepytoken"
     source: "github"
-    url: "https://github.com/NVlabs/nanolize"
-    summary: "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD"
-    reason: "new repo, topic:llm, created within 7d, stars:576"
+    url: "https://github.com/erkamyaman/sleepytoken"
+    summary: "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
+    reason: "new repo, topic:llm, created within 7d, stars:621"
     category: "open-source/fresh"
     tags:
+      - "ai"
       - "ai-agents"
+      - "automation"
       - "claude-code"
+      - "cli"
       - "codex"
       - "coding-agents"
-      - "llm"
-      - "mcp"
-      - "token-efficiency"
-    stars: 576
-    score: 78
+      - "gemini-cli"
+    stars: 621
+    score: 79
     verdict: "Watch"
-    captured_at: "2026-12-09"
+    captured_at: "2026-12-10"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
     summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:494023"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:495251"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -170,15 +170,15 @@ candidates:
       - "cpp"
       - "dsh-plugin"
       - "html"
-    stars: 494023
+    stars: 495251
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-09"
+    captured_at: "2026-12-10"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:269454"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:269849"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -189,48 +189,48 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 269454
+    stars: 269849
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-09"
-  - name: "firecrawl/firecrawl"
+    captured_at: "2026-12-10"
+  - name: "n8n-io/n8n"
     source: "github"
-    url: "https://github.com/firecrawl/firecrawl"
-    summary: "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else."
-    reason: "major repo update, topic:llm, pushed within 7d, stars:218486"
+    url: "https://github.com/n8n-io/n8n"
+    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:213650"
     category: "open-source/updated"
     tags:
       - "ai"
-      - "ai-agents"
-      - "ai-crawler"
-      - "ai-scraping"
-      - "ai-search"
-      - "crawler"
-      - "data-extraction"
-      - "html-to-markdown"
-    stars: 218486
+      - "apis"
+      - "automation"
+      - "cli"
+      - "data-flow"
+      - "development"
+      - "integration-framework"
+      - "integrations"
+    stars: 213650
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-09"
-  - name: "langchain-ai/langchain"
+    captured_at: "2026-12-10"
+  - name: "DietrichGebert/ponytail"
     source: "github"
-    url: "https://github.com/langchain-ai/langchain"
-    summary: "The agent engineering platform."
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:150574"
+    url: "https://github.com/DietrichGebert/ponytail"
+    summary: "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:208196"
     category: "open-source/updated"
     tags:
-      - "agents"
-      - "ai"
+      - "agent-skills"
       - "ai-agents"
-      - "anthropic"
-      - "chatgpt"
-      - "deepagents"
-      - "enterprise"
-      - "framework"
-    stars: 150574
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "cursor-rules"
+      - "developer-tools"
+      - "llm"
+    stars: 208196
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-09"
+    captured_at: "2026-12-10"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

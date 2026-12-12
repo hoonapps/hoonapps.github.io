@@ -1,4 +1,4 @@
-generated_at: "2026-12-11T12:06:16+00:00"
+generated_at: "2026-12-12T12:20:48+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/HKUDS/Game-Anything"
     summary: "Game-Anything: Play Games. Learn Anything"
-    reason: "new repo, topic:llm, created within 7d, stars:6065"
+    reason: "new repo, topic:llm, created within 7d, stars:6368"
     category: "open-source/fresh"
     tags:
       - "agentic-ai"
@@ -26,15 +26,15 @@ candidates:
       - "game-development"
       - "game-generation"
       - "llm"
-    stars: 6065
+    stars: 6368
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "51bodila/all-uncensored-ai"
     source: "github"
     url: "https://github.com/51bodila/all-uncensored-ai"
     summary: "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-    reason: "new repo, topic:llm, created within 7d, stars:3200"
+    reason: "new repo, topic:llm, created within 7d, stars:5459"
     category: "open-source/fresh"
     tags:
       - "abliterated"
@@ -45,15 +45,15 @@ candidates:
       - "local-llm"
       - "offline-ai"
       - "ollama"
-    stars: 3200
+    stars: 5459
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "Misakago/langcore-live2d-studio"
     source: "github"
     url: "https://github.com/Misakago/langcore-live2d-studio"
     summary: "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:2339"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:2800"
     category: "open-source/fresh"
     tags:
       - "2d-animation"
@@ -64,15 +64,15 @@ candidates:
       - "avatar"
       - "cloudflare-workers"
       - "face-tracking"
-    stars: 2339
+    stars: 2800
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "liebridunin1973/meshmuse"
     source: "github"
     url: "https://github.com/liebridunin1973/meshmuse"
     summary: "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
-    reason: "new repo, topic:llm, created within 7d, stars:1431"
+    reason: "new repo, topic:llm, created within 7d, stars:1435"
     category: "open-source/fresh"
     tags:
       - "3d-modeling"
@@ -83,15 +83,15 @@ candidates:
       - "blender-addon"
       - "blender-extension"
       - "creative-tools"
-    stars: 1431
+    stars: 1435
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "erkamyaman/sleepytoken"
     source: "github"
     url: "https://github.com/erkamyaman/sleepytoken"
     summary: "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
-    reason: "new repo, topic:llm, created within 7d, stars:781"
+    reason: "new repo, topic:llm, created within 7d, stars:1009"
     category: "open-source/fresh"
     tags:
       - "ai"
@@ -102,15 +102,15 @@ candidates:
       - "codex"
       - "coding-agents"
       - "gemini-cli"
-    stars: 781
-    score: 86
+    stars: 1009
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "onuncapca1973/patchmind-free-api-for-blender"
     source: "github"
     url: "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
     summary: "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
-    reason: "new repo, topic:generative-ai, created within 7d, stars:715"
+    reason: "new repo, topic:generative-ai, created within 7d, stars:716"
     category: "open-source/fresh"
     tags:
       - "3d-modeling"
@@ -121,34 +121,34 @@ candidates:
       - "blender"
       - "blender-addon"
       - "blender-extension"
-    stars: 715
+    stars: 716
     score: 83
     verdict: "Watch"
-    captured_at: "2026-12-11"
-  - name: "morluto/rea"
+    captured_at: "2026-12-12"
+  - name: "51bodila/awesome-chatgpt-trading"
     source: "github"
-    url: "https://github.com/morluto/rea"
-    summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:496251"
-    category: "open-source/updated"
+    url: "https://github.com/51bodila/awesome-chatgpt-trading"
+    summary: "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the bra..."
+    reason: "new repo, topic:llm, created within 7d, stars:588"
+    category: "open-source/fresh"
     tags:
-      - "agent-skills"
-      - "ai"
-      - "android"
-      - "claude-code"
-      - "cli"
-      - "cpp"
-      - "dsh-plugin"
-      - "html"
-    stars: 496251
-    score: 75
+      - "ai-trading"
+      - "algorithmic-trading"
+      - "alpaca"
+      - "backtesting"
+      - "chatgpt"
+      - "codex"
+      - "learn-trading"
+      - "llm"
+    stars: 588
+    score: 78
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:270551"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:270840"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -159,15 +159,15 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 270551
+    stars: 270840
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
   - name: "n8n-io/n8n"
     source: "github"
     url: "https://github.com/n8n-io/n8n"
     summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:213827"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:213914"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -178,67 +178,67 @@ candidates:
       - "development"
       - "integration-framework"
       - "integrations"
-    stars: 213827
+    stars: 213914
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-11"
-  - name: "open-webui/open-webui"
+    captured_at: "2026-12-12"
+  - name: "langchain-ai/langchain"
     source: "github"
-    url: "https://github.com/open-webui/open-webui"
-    summary: "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    reason: "major repo update, topic:rag, pushed within 7d, stars:160798"
+    url: "https://github.com/langchain-ai/langchain"
+    summary: "The agent engineering platform."
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:150695"
     category: "open-source/updated"
     tags:
+      - "agents"
       - "ai"
-      - "llm"
-      - "llm-ui"
-      - "llm-webui"
-      - "llms"
-      - "mcp"
-      - "ollama"
-      - "ollama-webui"
-    stars: 160798
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-11"
-  - name: "paperclipai/paperclip"
-    source: "github"
-    url: "https://github.com/paperclipai/paperclip"
-    summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:121058"
-    category: "open-source/updated"
-    tags:
-      - "acpx"
-      - "agent-orchestration"
-      - "agent-skills"
-      - "agentic-ai"
       - "ai-agents"
-      - "ai-engineering"
-      - "ai-governance"
-      - "ai-tools"
-    stars: 121058
+      - "anthropic"
+      - "chatgpt"
+      - "deepagents"
+      - "enterprise"
+      - "framework"
+    stars: 150695
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-11"
-  - name: "heygen-com/hyperframes"
+    captured_at: "2026-12-12"
+  - name: "tt-a1i/archify"
     source: "github"
-    url: "https://github.com/heygen-com/hyperframes"
-    summary: "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:98573"
+    url: "https://github.com/tt-a1i/archify"
+    summary: "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Cl..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:108378"
     category: "open-source/updated"
     tags:
       - "agent-skills"
-      - "ai"
       - "ai-agents"
-      - "ai-video"
-      - "ai-video-editor"
-      - "animation"
+      - "architecture-diagram"
       - "claude-code"
-      - "ffmpeg"
-    stars: 98573
+      - "claude-skills"
+      - "code-analysis"
+      - "codex"
+      - "coding-agents"
+    stars: 108378
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-11"
+    captured_at: "2026-12-12"
+  - name: "ruvnet/RuView"
+    source: "github"
+    url: "https://github.com/ruvnet/RuView"
+    summary: "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:107106"
+    category: "open-source/updated"
+    tags:
+      - "claude"
+      - "claude-code"
+      - "esp32"
+      - "firmware"
+      - "home-assistant"
+      - "home-automation"
+      - "iot"
+      - "mcp"
+    stars: 107106
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-12"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

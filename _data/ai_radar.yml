@@ -1,4 +1,4 @@
-generated_at: "2026-12-13T10:03:05+00:00"
+generated_at: "2026-12-14T10:50:16+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/51bodila/all-uncensored-ai"
     summary: "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-    reason: "new repo, topic:llm, created within 7d, stars:5991"
+    reason: "new repo, topic:llm, created within 7d, stars:6478"
     category: "open-source/fresh"
     tags:
       - "abliterated"
@@ -26,15 +26,15 @@ candidates:
       - "local-llm"
       - "offline-ai"
       - "ollama"
-    stars: 5991
+    stars: 6478
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-13"
-  - name: "Misakago/langcore-live2d-studio"
+    captured_at: "2026-12-14"
+  - name: "Misakago/banana-live2d-studio"
     source: "github"
-    url: "https://github.com/Misakago/langcore-live2d-studio"
-    summary: "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:3010"
+    url: "https://github.com/Misakago/banana-live2d-studio"
+    summary: "Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools."
+    reason: "new repo, topic:ai-agent, created within 7d, stars:3180"
     category: "open-source/fresh"
     tags:
       - "2d-animation"
@@ -45,34 +45,15 @@ candidates:
       - "avatar"
       - "cloudflare-workers"
       - "face-tracking"
-    stars: 3010
+    stars: 3180
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-13"
-  - name: "liebridunin1973/meshmuse"
-    source: "github"
-    url: "https://github.com/liebridunin1973/meshmuse"
-    summary: "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
-    reason: "new repo, topic:llm, created within 7d, stars:1438"
-    category: "open-source/fresh"
-    tags:
-      - "3d-modeling"
-      - "ai-3d"
-      - "ai-assistant"
-      - "automation"
-      - "blender"
-      - "blender-addon"
-      - "blender-extension"
-      - "creative-tools"
-    stars: 1438
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
   - name: "erkamyaman/sleepytoken"
     source: "github"
     url: "https://github.com/erkamyaman/sleepytoken"
     summary: "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
-    reason: "new repo, topic:llm, created within 7d, stars:1117"
+    reason: "new repo, topic:llm, created within 7d, stars:1340"
     category: "open-source/fresh"
     tags:
       - "ai"
@@ -83,15 +64,15 @@ candidates:
       - "codex"
       - "coding-agents"
       - "gemini-cli"
-    stars: 1117
+    stars: 1340
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
   - name: "51bodila/awesome-chatgpt-trading"
     source: "github"
     url: "https://github.com/51bodila/awesome-chatgpt-trading"
     summary: "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the bra..."
-    reason: "new repo, topic:llm, created within 7d, stars:931"
+    reason: "new repo, topic:llm, created within 7d, stars:1022"
     category: "open-source/fresh"
     tags:
       - "ai-trading"
@@ -102,34 +83,15 @@ candidates:
       - "codex"
       - "learn-trading"
       - "llm"
-    stars: 931
+    stars: 1022
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-13"
-  - name: "onuncapca1973/patchmind-free-api-for-blender"
-    source: "github"
-    url: "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
-    summary: "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed."
-    reason: "new repo, topic:generative-ai, created within 7d, stars:716"
-    category: "open-source/fresh"
-    tags:
-      - "3d-modeling"
-      - "3d-sculpting"
-      - "ai"
-      - "ai-materials"
-      - "ai-texturing"
-      - "blender"
-      - "blender-addon"
-      - "blender-extension"
-    stars: 716
-    score: 83
-    verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
   - name: "hejingzhouai/geminidock"
     source: "github"
     url: "https://github.com/hejingzhouai/geminidock"
     summary: "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent vi..."
-    reason: "new repo, topic:mcp, created within 7d, stars:606"
+    reason: "new repo, topic:mcp, created within 7d, stars:740"
     category: "open-source/fresh"
     tags:
       - "ai-coding"
@@ -140,15 +102,34 @@ candidates:
       - "gemini"
       - "geminidock"
       - "macos"
-    stars: 606
-    score: 79
+    stars: 740
+    score: 84
     verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
+  - name: "morluto/rea"
+    source: "github"
+    url: "https://github.com/morluto/rea"
+    summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:498936"
+    category: "open-source/updated"
+    tags:
+      - "agent-skills"
+      - "ai"
+      - "android"
+      - "claude-code"
+      - "cli"
+      - "cpp"
+      - "dsh-plugin"
+      - "html"
+    stars: 498936
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-14"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:271324"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:271957"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -159,15 +140,72 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 271324
+    stars: 271957
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
+  - name: "n8n-io/n8n"
+    source: "github"
+    url: "https://github.com/n8n-io/n8n"
+    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:214101"
+    category: "open-source/updated"
+    tags:
+      - "ai"
+      - "apis"
+      - "automation"
+      - "cli"
+      - "data-flow"
+      - "development"
+      - "integration-framework"
+      - "integrations"
+    stars: 214101
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-14"
+  - name: "DietrichGebert/ponytail"
+    source: "github"
+    url: "https://github.com/DietrichGebert/ponytail"
+    summary: "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:212792"
+    category: "open-source/updated"
+    tags:
+      - "agent-skills"
+      - "ai-agents"
+      - "claude"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "cursor-rules"
+      - "developer-tools"
+      - "llm"
+    stars: 212792
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-14"
+  - name: "langgenius/dify"
+    source: "github"
+    url: "https://github.com/langgenius/dify"
+    summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:163039"
+    category: "open-source/updated"
+    tags:
+      - "agent"
+      - "agentic-ai"
+      - "agentic-framework"
+      - "agentic-workflow"
+      - "ai"
+      - "automation"
+      - "claude"
+      - "deepseek"
+    stars: 163039
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-14"
   - name: "open-webui/open-webui"
     source: "github"
     url: "https://github.com/open-webui/open-webui"
     summary: "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    reason: "major repo update, topic:rag, pushed within 7d, stars:160941"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:161029"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -178,15 +216,15 @@ candidates:
       - "mcp"
       - "ollama"
       - "ollama-webui"
-    stars: 160941
+    stars: 161029
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
   - name: "thedotmack/claude-mem"
     source: "github"
     url: "https://github.com/thedotmack/claude-mem"
     summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:122743"
+    reason: "major repo update, topic:rag, pushed within 7d, stars:122856"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -197,48 +235,10 @@ candidates:
       - "chromadb"
       - "claude"
       - "claude-agent-sdk"
-    stars: 122743
+    stars: 122856
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-13"
-  - name: "heygen-com/hyperframes"
-    source: "github"
-    url: "https://github.com/heygen-com/hyperframes"
-    summary: "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:100893"
-    category: "open-source/updated"
-    tags:
-      - "agent-skills"
-      - "ai"
-      - "ai-agents"
-      - "ai-video"
-      - "ai-video-editor"
-      - "animation"
-      - "claude-code"
-      - "ffmpeg"
-    stars: 100893
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-13"
-  - name: "infiniflow/ragflow"
-    source: "github"
-    url: "https://github.com/infiniflow/ragflow"
-    summary: "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:95489"
-    category: "open-source/updated"
-    tags:
-      - "agent-harness"
-      - "agent-native-database"
-      - "agentic-ai"
-      - "agentic-retrieval"
-      - "agentic-search"
-      - "ai"
-      - "ai-agents"
-      - "context-engine"
-    stars: 95489
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-13"
+    captured_at: "2026-12-14"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

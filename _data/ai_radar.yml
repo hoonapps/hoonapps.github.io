@@ -1,4 +1,4 @@
-generated_at: "2026-12-16T10:13:17+00:00"
+generated_at: "2026-12-17T03:18:20+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,45 +15,26 @@ candidates:
     source: "github"
     url: "https://github.com/walidboulanouar/freefall"
     summary: "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
-    reason: "new repo, topic:llm, created within 7d, stars:12220"
+    reason: "new repo, topic:llm, created within 7d, stars:19541"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
       - "claude"
       - "computer-use"
+      - "desktop-agent"
       - "gemini"
+      - "linux"
       - "llm"
       - "macos"
-      - "mcp"
-      - "open-source"
-    stars: 12220
+    stars: 19541
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-16"
-  - name: "51bodila/all-uncensored-ai"
-    source: "github"
-    url: "https://github.com/51bodila/all-uncensored-ai"
-    summary: "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private."
-    reason: "new repo, topic:llm, created within 7d, stars:7068"
-    category: "open-source/fresh"
-    tags:
-      - "abliterated"
-      - "cli"
-      - "gguf"
-      - "llm"
-      - "local-ai"
-      - "local-llm"
-      - "offline-ai"
-      - "ollama"
-    stars: 7068
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
   - name: "saadkamal/opensky"
     source: "github"
     url: "https://github.com/saadkamal/opensky"
     summary: "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama an..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:1515"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:3200"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -64,15 +45,34 @@ candidates:
       - "desktop-automation"
       - "electron"
       - "gemini-live"
-    stars: 1515
+    stars: 3200
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
+  - name: "lymvista/DeskDive"
+    source: "github"
+    url: "https://github.com/lymvista/DeskDive"
+    summary: "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+    reason: "new repo, topic:mcp, created within 7d, stars:1291"
+    category: "open-source/fresh"
+    tags:
+      - "codex"
+      - "computer-use"
+      - "computer-use-agent"
+      - "deepseek"
+      - "desktop-agent"
+      - "desktop-automation"
+      - "gemini-live"
+      - "gui-agent"
+    stars: 1291
+    score: 90
+    verdict: "Watch"
+    captured_at: "2026-12-17"
   - name: "51bodila/awesome-chatgpt-trading"
     source: "github"
     url: "https://github.com/51bodila/awesome-chatgpt-trading"
     summary: "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the bra..."
-    reason: "new repo, topic:llm, created within 7d, stars:1138"
+    reason: "new repo, topic:llm, created within 7d, stars:1153"
     category: "open-source/fresh"
     tags:
       - "ai-trading"
@@ -83,34 +83,15 @@ candidates:
       - "codex"
       - "learn-trading"
       - "llm"
-    stars: 1138
+    stars: 1153
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-16"
-  - name: "future-agi/omega"
-    source: "github"
-    url: "https://github.com/future-agi/omega"
-    summary: "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
-    reason: "new repo, topic:mcp, created within 7d, stars:1071"
-    category: "open-source/fresh"
-    tags:
-      - "agent-framework"
-      - "ai-agents"
-      - "autonomous-agents"
-      - "mcp"
-      - "multi-agent"
-      - "open-source"
-      - "python"
-      - "typescript"
-    stars: 1071
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
   - name: "hejingzhouai/geminidock"
     source: "github"
     url: "https://github.com/hejingzhouai/geminidock"
     summary: "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent vi..."
-    reason: "new repo, topic:mcp, created within 7d, stars:818"
+    reason: "new repo, topic:mcp, created within 7d, stars:849"
     category: "open-source/fresh"
     tags:
       - "ai-coding"
@@ -121,15 +102,15 @@ candidates:
       - "gemini"
       - "geminidock"
       - "macos"
-    stars: 818
-    score: 87
+    stars: 849
+    score: 88
     verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
   - name: "Ask HN: How do you deal with AI anxiety?"
     source: "hacker-news"
     url: "https://news.ycombinator.com/item?id=50890747"
     summary: "Ask HN: How do you deal with AI anxiety?"
-    reason: "query:AI coding tool, points:672, comments:754"
+    reason: "query:AI coding tool, points:679, comments:767"
     category: "discussion"
     tags:
       - "ai"
@@ -138,12 +119,44 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
+  - name: "nexu-io/opendesign-tv"
+    source: "github"
+    url: "https://github.com/nexu-io/opendesign-tv"
+    summary: "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Code..."
+    reason: "new repo, topic:mcp, created within 7d, stars:533"
+    category: "open-source/fresh"
+    tags:
+      - "agent-skills"
+      - "ai-agents"
+      - "ai-video"
+      - "claude-code"
+      - "codex"
+      - "deepseek"
+      - "deepseek-harness"
+      - "dramabox"
+    stars: 533
+    score: 76
+    verdict: "Watch"
+    captured_at: "2026-12-17"
+  - name: "Brazil's Nubank will provide an MCP server for AI agents"
+    source: "hacker-news"
+    url: "https://nu-mcp.nubank.com.br/?lang=en"
+    summary: "Brazil's Nubank will provide an MCP server for AI agents"
+    reason: "query:MCP server, points:132, comments:64"
+    category: "discussion"
+    tags:
+      - "mcp"
+      - "server"
+    stars: 0
+    score: 76
+    verdict: "Watch"
+    captured_at: "2026-12-17"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
     summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:501134"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:501933"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -154,15 +167,15 @@ candidates:
       - "cpp"
       - "dsh-plugin"
       - "html"
-    stars: 501134
+    stars: 501933
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:273318"
+    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:273584"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -173,53 +186,34 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 273318
+    stars: 273584
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-16"
-  - name: "n8n-io/n8n"
+    captured_at: "2026-12-17"
+  - name: "langgenius/dify"
     source: "github"
-    url: "https://github.com/n8n-io/n8n"
-    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:214301"
+    url: "https://github.com/langgenius/dify"
+    summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:163183"
     category: "open-source/updated"
     tags:
+      - "agent"
+      - "agentic-ai"
+      - "agentic-framework"
+      - "agentic-workflow"
       - "ai"
-      - "apis"
       - "automation"
-      - "cli"
-      - "data-flow"
-      - "development"
-      - "integration-framework"
-      - "integrations"
-    stars: 214301
+      - "claude"
+      - "deepseek"
+    stars: 163183
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-16"
-  - name: "open-webui/open-webui"
-    source: "github"
-    url: "https://github.com/open-webui/open-webui"
-    summary: "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    reason: "major repo update, topic:rag, pushed within 7d, stars:161209"
-    category: "open-source/updated"
-    tags:
-      - "ai"
-      - "llm"
-      - "llm-ui"
-      - "llm-webui"
-      - "llms"
-      - "mcp"
-      - "ollama"
-      - "ollama-webui"
-    stars: 161209
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
   - name: "paperclipai/paperclip"
     source: "github"
     url: "https://github.com/paperclipai/paperclip"
     summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:122281"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:122464"
     category: "open-source/updated"
     tags:
       - "acpx"
@@ -230,10 +224,10 @@ candidates:
       - "ai-engineering"
       - "ai-governance"
       - "ai-tools"
-    stars: 122281
+    stars: 122464
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-16"
+    captured_at: "2026-12-17"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

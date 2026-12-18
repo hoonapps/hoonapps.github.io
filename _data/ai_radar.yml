@@ -1,4 +1,4 @@
-generated_at: "2026-12-17T03:18:20+00:00"
+generated_at: "2026-12-18T02:28:02+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/walidboulanouar/freefall"
     summary: "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
-    reason: "new repo, topic:llm, created within 7d, stars:19541"
+    reason: "new repo, topic:llm, created within 7d, stars:26287"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -26,15 +26,15 @@ candidates:
       - "linux"
       - "llm"
       - "macos"
-    stars: 19541
+    stars: 26287
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-17"
+    captured_at: "2026-12-18"
   - name: "saadkamal/opensky"
     source: "github"
     url: "https://github.com/saadkamal/opensky"
     summary: "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama an..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:3200"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:4901"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -45,15 +45,15 @@ candidates:
       - "desktop-automation"
       - "electron"
       - "gemini-live"
-    stars: 3200
+    stars: 4901
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-17"
+    captured_at: "2026-12-18"
   - name: "lymvista/DeskDive"
     source: "github"
     url: "https://github.com/lymvista/DeskDive"
-    summary: "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
-    reason: "new repo, topic:mcp, created within 7d, stars:1291"
+    summary: "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
+    reason: "new repo, topic:mcp, created within 7d, stars:2340"
     category: "open-source/fresh"
     tags:
       - "codex"
@@ -64,67 +64,15 @@ candidates:
       - "desktop-automation"
       - "gemini-live"
       - "gui-agent"
-    stars: 1291
+    stars: 2340
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-17"
-  - name: "51bodila/awesome-chatgpt-trading"
+    captured_at: "2026-12-18"
+  - name: "nexu-io/opentv"
     source: "github"
-    url: "https://github.com/51bodila/awesome-chatgpt-trading"
-    summary: "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the bra..."
-    reason: "new repo, topic:llm, created within 7d, stars:1153"
-    category: "open-source/fresh"
-    tags:
-      - "ai-trading"
-      - "algorithmic-trading"
-      - "alpaca"
-      - "backtesting"
-      - "chatgpt"
-      - "codex"
-      - "learn-trading"
-      - "llm"
-    stars: 1153
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-17"
-  - name: "hejingzhouai/geminidock"
-    source: "github"
-    url: "https://github.com/hejingzhouai/geminidock"
-    summary: "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent vi..."
-    reason: "new repo, topic:mcp, created within 7d, stars:849"
-    category: "open-source/fresh"
-    tags:
-      - "ai-coding"
-      - "antigravity"
-      - "claude-code"
-      - "codex"
-      - "cursor"
-      - "gemini"
-      - "geminidock"
-      - "macos"
-    stars: 849
-    score: 88
-    verdict: "Watch"
-    captured_at: "2026-12-17"
-  - name: "Ask HN: How do you deal with AI anxiety?"
-    source: "hacker-news"
-    url: "https://news.ycombinator.com/item?id=50890747"
-    summary: "Ask HN: How do you deal with AI anxiety?"
-    reason: "query:AI coding tool, points:679, comments:767"
-    category: "discussion"
-    tags:
-      - "ai"
-      - "coding"
-      - "tool"
-    stars: 0
-    score: 85
-    verdict: "Watch"
-    captured_at: "2026-12-17"
-  - name: "nexu-io/opendesign-tv"
-    source: "github"
-    url: "https://github.com/nexu-io/opendesign-tv"
+    url: "https://github.com/nexu-io/opentv"
     summary: "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Code..."
-    reason: "new repo, topic:mcp, created within 7d, stars:533"
+    reason: "new repo, topic:mcp, created within 7d, stars:1090"
     category: "open-source/fresh"
     tags:
       - "agent-skills"
@@ -135,15 +83,48 @@ candidates:
       - "deepseek"
       - "deepseek-harness"
       - "dramabox"
-    stars: 533
-    score: 76
+    stars: 1090
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-17"
+    captured_at: "2026-12-18"
+  - name: "hejingzhouai/geminidock"
+    source: "github"
+    url: "https://github.com/hejingzhouai/geminidock"
+    summary: "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent vi..."
+    reason: "new repo, topic:mcp, created within 7d, stars:890"
+    category: "open-source/fresh"
+    tags:
+      - "ai-coding"
+      - "antigravity"
+      - "claude-code"
+      - "codex"
+      - "cursor"
+      - "gemini"
+      - "geminidock"
+      - "macos"
+    stars: 890
+    score: 90
+    verdict: "Watch"
+    captured_at: "2026-12-18"
+  - name: "Ask HN: How do you deal with AI anxiety?"
+    source: "hacker-news"
+    url: "https://news.ycombinator.com/item?id=50890747"
+    summary: "Ask HN: How do you deal with AI anxiety?"
+    reason: "query:AI coding tool, points:682, comments:769"
+    category: "discussion"
+    tags:
+      - "ai"
+      - "coding"
+      - "tool"
+    stars: 0
+    score: 85
+    verdict: "Watch"
+    captured_at: "2026-12-18"
   - name: "Brazil's Nubank will provide an MCP server for AI agents"
     source: "hacker-news"
     url: "https://nu-mcp.nubank.com.br/?lang=en"
     summary: "Brazil's Nubank will provide an MCP server for AI agents"
-    reason: "query:MCP server, points:132, comments:64"
+    reason: "query:MCP server, points:133, comments:64"
     category: "discussion"
     tags:
       - "mcp"
@@ -151,31 +132,12 @@ candidates:
     stars: 0
     score: 76
     verdict: "Watch"
-    captured_at: "2026-12-17"
-  - name: "morluto/rea"
-    source: "github"
-    url: "https://github.com/morluto/rea"
-    summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:501933"
-    category: "open-source/updated"
-    tags:
-      - "agent-skills"
-      - "ai"
-      - "android"
-      - "claude-code"
-      - "cli"
-      - "cpp"
-      - "dsh-plugin"
-      - "html"
-    stars: 501933
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-17"
+    captured_at: "2026-12-18"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:273584"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:273956"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -186,15 +148,34 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 273584
+    stars: 273956
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-17"
+    captured_at: "2026-12-18"
+  - name: "n8n-io/n8n"
+    source: "github"
+    url: "https://github.com/n8n-io/n8n"
+    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:214489"
+    category: "open-source/updated"
+    tags:
+      - "ai"
+      - "apis"
+      - "automation"
+      - "cli"
+      - "data-flow"
+      - "development"
+      - "integration-framework"
+      - "integrations"
+    stars: 214489
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-18"
   - name: "langgenius/dify"
     source: "github"
     url: "https://github.com/langgenius/dify"
     summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
-    reason: "major repo update, topic:llm, pushed within 7d, stars:163183"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:163251"
     category: "open-source/updated"
     tags:
       - "agent"
@@ -205,29 +186,46 @@ candidates:
       - "automation"
       - "claude"
       - "deepseek"
-    stars: 163183
+    stars: 163251
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-17"
-  - name: "paperclipai/paperclip"
+    captured_at: "2026-12-18"
+  - name: "langflow-ai/langflow"
     source: "github"
-    url: "https://github.com/paperclipai/paperclip"
-    summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:122464"
+    url: "https://github.com/langflow-ai/langflow"
+    summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157359"
     category: "open-source/updated"
     tags:
-      - "acpx"
-      - "agent-orchestration"
-      - "agent-skills"
-      - "agentic-ai"
-      - "ai-agents"
-      - "ai-engineering"
-      - "ai-governance"
-      - "ai-tools"
-    stars: 122464
+      - "agents"
+      - "chatgpt"
+      - "generative-ai"
+      - "large-language-models"
+      - "multiagent"
+      - "react-flow"
+    stars: 157359
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-17"
+    captured_at: "2026-12-18"
+  - name: "thedotmack/claude-mem"
+    source: "github"
+    url: "https://github.com/thedotmack/claude-mem"
+    summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
+    reason: "major repo update, topic:rag, pushed within 7d, stars:123254"
+    category: "open-source/updated"
+    tags:
+      - "ai"
+      - "ai-agents"
+      - "ai-memory"
+      - "anthropic"
+      - "artificial-intelligence"
+      - "chromadb"
+      - "claude"
+      - "claude-agent-sdk"
+    stars: 123254
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-18"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

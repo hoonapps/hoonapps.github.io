@@ -1,4 +1,4 @@
-generated_at: "2026-12-21T02:18:16+00:00"
+generated_at: "2026-12-22T03:57:46+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -11,49 +11,11 @@ sources:
     url: ""
     signal: "Threads, X, Discord, newsletters, private notes"
 candidates:
-  - name: "walidboulanouar/freefall"
-    source: "github"
-    url: "https://github.com/walidboulanouar/freefall"
-    summary: "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
-    reason: "new repo, topic:llm, created within 7d, stars:36321"
-    category: "open-source/fresh"
-    tags:
-      - "ai-agent"
-      - "claude"
-      - "computer-use"
-      - "desktop-agent"
-      - "gemini"
-      - "linux"
-      - "llm"
-      - "macos"
-    stars: 36321
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-21"
-  - name: "lymvista/DeskDive"
-    source: "github"
-    url: "https://github.com/lymvista/DeskDive"
-    summary: "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP."
-    reason: "new repo, topic:mcp, created within 7d, stars:4553"
-    category: "open-source/fresh"
-    tags:
-      - "codex"
-      - "computer-use"
-      - "computer-use-agent"
-      - "deepseek"
-      - "desktop-agent"
-      - "desktop-automation"
-      - "gemini-live"
-      - "gui-agent"
-    stars: 4553
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-21"
   - name: "Bndrwe/bob"
     source: "github"
     url: "https://github.com/Bndrwe/bob"
-    summary: "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs."
-    reason: "new repo, topic:mcp, created within 7d, stars:2418"
+    summary: "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies."
+    reason: "new repo, topic:mcp, created within 7d, stars:2860"
     category: "open-source/fresh"
     tags:
       - "3d"
@@ -64,34 +26,15 @@ candidates:
       - "mcp"
       - "path-tracing"
       - "rattle"
-    stars: 2418
+    stars: 2860
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-21"
-  - name: "web-casa/divemakeup"
-    source: "github"
-    url: "https://github.com/web-casa/divemakeup"
-    summary: "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini L..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:1192"
-    category: "open-source/fresh"
-    tags:
-      - "ai-agent"
-      - "byok"
-      - "computer-use"
-      - "computer-use-agent"
-      - "desktop-agent"
-      - "desktop-automation"
-      - "gemini-live"
-      - "linux"
-    stars: 1192
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-21"
+    captured_at: "2026-12-22"
   - name: "Sudhendra/pretrain-index"
     source: "github"
     url: "https://github.com/Sudhendra/pretrain-index"
     summary: "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
-    reason: "new repo, topic:llm, created within 7d, stars:942"
+    reason: "new repo, topic:llm, created within 7d, stars:1677"
     category: "open-source/fresh"
     tags:
       - "ai-agents"
@@ -102,34 +45,53 @@ candidates:
       - "machine-learning"
       - "mcp"
       - "mcp-server"
-    stars: 942
+    stars: 1677
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-21"
-  - name: "huizhi-ai/AI-IAM"
+    captured_at: "2026-12-22"
+  - name: "yushu-ing/MacOverseas"
     source: "github"
-    url: "https://github.com/huizhi-ai/AI-IAM"
-    summary: "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:880"
+    url: "https://github.com/yushu-ing/MacOverseas"
+    summary: "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News..."
+    reason: "new repo, topic:llm, created within 7d, stars:1302"
+    category: "open-source/fresh"
+    tags:
+      - "appkit"
+      - "apple-intelligence"
+      - "apple-maps"
+      - "apple-news"
+      - "apple-silicon"
+      - "cat-app"
+      - "chatgpt"
+      - "claude"
+    stars: 1302
+    score: 90
+    verdict: "Watch"
+    captured_at: "2026-12-22"
+  - name: "web-casa/divemakeup"
+    source: "github"
+    url: "https://github.com/web-casa/divemakeup"
+    summary: "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini L..."
+    reason: "new repo, topic:ai-agent, created within 7d, stars:1296"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
-      - "apisix"
-      - "iam"
-      - "litellm"
-      - "mcp"
-      - "oauth2"
-      - "oidc"
-      - "rbac"
-    stars: 880
+      - "byok"
+      - "computer-use"
+      - "computer-use-agent"
+      - "desktop-agent"
+      - "desktop-automation"
+      - "gemini-live"
+      - "linux"
+    stars: 1296
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-21"
+    captured_at: "2026-12-22"
   - name: "xuliang2024/lowb"
     source: "github"
     url: "https://github.com/xuliang2024/lowb"
     summary: "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscrip..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:859"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:890"
     category: "open-source/fresh"
     tags:
       - "ai"
@@ -140,29 +102,47 @@ candidates:
       - "chatgpt"
       - "claude"
       - "claude-code"
-    stars: 859
-    score: 89
+    stars: 890
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-21"
-  - name: "Ask HN: How do you deal with AI anxiety?"
+    captured_at: "2026-12-22"
+  - name: "huizhi-ai/AI-IAM"
+    source: "github"
+    url: "https://github.com/huizhi-ai/AI-IAM"
+    summary: "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:845"
+    category: "open-source/fresh"
+    tags:
+      - "ai-agent"
+      - "apisix"
+      - "iam"
+      - "litellm"
+      - "mcp"
+      - "oauth2"
+      - "oidc"
+      - "rbac"
+    stars: 845
+    score: 88
+    verdict: "Watch"
+    captured_at: "2026-12-22"
+  - name: "Upload your agent logs to accelerate open-source LLM research"
     source: "hacker-news"
-    url: "https://news.ycombinator.com/item?id=50890747"
-    summary: "Ask HN: How do you deal with AI anxiety?"
-    reason: "query:AI coding tool, points:691, comments:782"
+    url: "https://commontraces.org/"
+    summary: "Upload your agent logs to accelerate open-source LLM research"
+    reason: "query:LLM agent, points:530, comments:68"
     category: "discussion"
     tags:
-      - "ai"
-      - "coding"
-      - "tool"
+      - "llm"
+      - "agent"
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-12-21"
+    captured_at: "2026-12-22"
   - name: "DanielOu1208/stardive"
     source: "github"
     url: "https://github.com/DanielOu1208/stardive"
     summary: "Voice-driven agent that operates an iPhone in real time, running on the phone."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:574"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:624"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -170,47 +150,15 @@ candidates:
       - "iphone"
       - "swift"
       - "voice-agent"
-    stars: 574
-    score: 77
+    stars: 624
+    score: 79
     verdict: "Watch"
-    captured_at: "2026-12-21"
-  - name: "EschatiaLabs/localdive"
-    source: "github"
-    url: "https://github.com/EschatiaLabs/localdive"
-    summary: "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local mode..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:540"
-    category: "open-source/fresh"
-    tags:
-      - "ai-agent"
-      - "computer-use"
-      - "desktop-automation"
-      - "good-first-issue"
-      - "gui-agent"
-      - "help-wanted"
-      - "linux"
-      - "local-ai"
-    stars: 540
-    score: 76
-    verdict: "Watch"
-    captured_at: "2026-12-21"
-  - name: "Brazil's Nubank will provide an MCP server for AI agents"
-    source: "hacker-news"
-    url: "https://nu-mcp.nubank.com.br/?lang=en"
-    summary: "Brazil's Nubank will provide an MCP server for AI agents"
-    reason: "query:MCP server, points:133, comments:66"
-    category: "discussion"
-    tags:
-      - "mcp"
-      - "server"
-    stars: 0
-    score: 76
-    verdict: "Watch"
-    captured_at: "2026-12-21"
+    captured_at: "2026-12-22"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
     summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:505718"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:506950"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -221,10 +169,67 @@ candidates:
       - "cpp"
       - "dsh-plugin"
       - "html"
-    stars: 505718
+    stars: 506950
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-21"
+    captured_at: "2026-12-22"
+  - name: "NousResearch/hermes-agent"
+    source: "github"
+    url: "https://github.com/NousResearch/hermes-agent"
+    summary: "The agent that grows with you"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:275257"
+    category: "open-source/updated"
+    tags:
+      - "ai"
+      - "ai-agent"
+      - "ai-agents"
+      - "anthropic"
+      - "chatgpt"
+      - "claude"
+      - "claude-code"
+      - "codex"
+    stars: 275257
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-22"
+  - name: "n8n-io/n8n"
+    source: "github"
+    url: "https://github.com/n8n-io/n8n"
+    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:214906"
+    category: "open-source/updated"
+    tags:
+      - "ai"
+      - "apis"
+      - "automation"
+      - "cli"
+      - "data-flow"
+      - "development"
+      - "integration-framework"
+      - "integrations"
+    stars: 214906
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-22"
+  - name: "langgenius/dify"
+    source: "github"
+    url: "https://github.com/langgenius/dify"
+    summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:163490"
+    category: "open-source/updated"
+    tags:
+      - "agent"
+      - "agentic-ai"
+      - "agentic-framework"
+      - "agentic-workflow"
+      - "ai"
+      - "automation"
+      - "claude"
+      - "deepseek"
+    stars: 163490
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-22"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

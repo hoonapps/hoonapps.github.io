@@ -1,4 +1,4 @@
-generated_at: "2026-12-23T03:22:39+00:00"
+generated_at: "2026-12-24T03:25:55+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/Bndrwe/bob"
     summary: "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies."
-    reason: "new repo, topic:mcp, created within 7d, stars:3091"
+    reason: "new repo, topic:mcp, created within 7d, stars:3544"
     category: "open-source/fresh"
     tags:
       - "3d"
@@ -26,15 +26,15 @@ candidates:
       - "mcp"
       - "path-tracing"
       - "rattle"
-    stars: 3091
+    stars: 3544
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
   - name: "Sudhendra/pretrain-index"
     source: "github"
     url: "https://github.com/Sudhendra/pretrain-index"
     summary: "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
-    reason: "new repo, topic:llm, created within 7d, stars:1735"
+    reason: "new repo, topic:llm, created within 7d, stars:1776"
     category: "open-source/fresh"
     tags:
       - "ai-agents"
@@ -45,16 +45,16 @@ candidates:
       - "machine-learning"
       - "mcp"
       - "mcp-server"
-    stars: 1735
+    stars: 1776
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
   - name: "web-casa/divemakeup"
     source: "github"
     url: "https://github.com/web-casa/divemakeup"
     summary: "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini L..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:1349"
-    category: "open-source/fresh"
+    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:1397"
+    category: "open-source/updated"
     tags:
       - "ai-agent"
       - "byok"
@@ -64,15 +64,15 @@ candidates:
       - "desktop-automation"
       - "gemini-live"
       - "linux"
-    stars: 1349
+    stars: 1397
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
   - name: "qybaihe/skyphone"
     source: "github"
     url: "https://github.com/qybaihe/skyphone"
     summary: "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text comm..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:819"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:994"
     category: "open-source/fresh"
     tags:
       - "adb"
@@ -83,15 +83,15 @@ candidates:
       - "computer-use"
       - "desktop-app"
       - "ios"
-    stars: 819
-    score: 87
+    stars: 994
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
   - name: "Upload your agent logs to accelerate open-source LLM research"
     source: "hacker-news"
     url: "https://commontraces.org/"
     summary: "Upload your agent logs to accelerate open-source LLM research"
-    reason: "query:LLM agent, points:931, comments:267"
+    reason: "query:LLM agent, points:942, comments:267"
     category: "discussion"
     tags:
       - "llm"
@@ -99,12 +99,12 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
   - name: "JoasASantos/artex-arsenal-kit"
     source: "github"
     url: "https://github.com/JoasASantos/artex-arsenal-kit"
     summary: "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux."
-    reason: "new repo, topic:mcp, created within 7d, stars:648"
+    reason: "new repo, topic:mcp, created within 7d, stars:701"
     category: "open-source/fresh"
     tags:
       - "ai-redteam"
@@ -115,15 +115,34 @@ candidates:
       - "pentest"
       - "red-team"
       - "reverse-engineering"
-    stars: 648
-    score: 80
+    stars: 701
+    score: 83
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
+  - name: "morluto/rea"
+    source: "github"
+    url: "https://github.com/morluto/rea"
+    summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:509056"
+    category: "open-source/updated"
+    tags:
+      - "agent-skills"
+      - "ai"
+      - "android"
+      - "claude-code"
+      - "cli"
+      - "cpp"
+      - "dsh-plugin"
+      - "html"
+    stars: 509056
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-24"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:275536"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:275786"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -134,15 +153,34 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 275536
+    stars: 275786
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
+  - name: "Significant-Gravitas/AutoGPT"
+    source: "github"
+    url: "https://github.com/Significant-Gravitas/AutoGPT"
+    summary: "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:188699"
+    category: "open-source/updated"
+    tags:
+      - "agentic-ai"
+      - "agentic-workflow"
+      - "agents"
+      - "ai"
+      - "ai-agent-builder"
+      - "ai-agents"
+      - "artificial-intelligence"
+      - "automation"
+    stars: 188699
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-24"
   - name: "langgenius/dify"
     source: "github"
     url: "https://github.com/langgenius/dify"
     summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
-    reason: "major repo update, topic:llm, pushed within 7d, stars:163561"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:163610"
     category: "open-source/updated"
     tags:
       - "agent"
@@ -153,86 +191,46 @@ candidates:
       - "automation"
       - "claude"
       - "deepseek"
-    stars: 163561
+    stars: 163610
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-23"
-  - name: "thedotmack/claude-mem"
+    captured_at: "2026-12-24"
+  - name: "langflow-ai/langflow"
     source: "github"
-    url: "https://github.com/thedotmack/claude-mem"
-    summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:123883"
+    url: "https://github.com/langflow-ai/langflow"
+    summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157461"
     category: "open-source/updated"
     tags:
+      - "agents"
+      - "chatgpt"
+      - "generative-ai"
+      - "large-language-models"
+      - "multiagent"
+      - "react-flow"
+    stars: 157461
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-24"
+  - name: "langchain-ai/langchain"
+    source: "github"
+    url: "https://github.com/langchain-ai/langchain"
+    summary: "The agent engineering platform."
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:151127"
+    category: "open-source/updated"
+    tags:
+      - "agents"
       - "ai"
       - "ai-agents"
-      - "ai-memory"
       - "anthropic"
-      - "artificial-intelligence"
-      - "chromadb"
-      - "claude"
-      - "claude-agent-sdk"
-    stars: 123883
+      - "chatgpt"
+      - "deepagents"
+      - "enterprise"
+      - "framework"
+    stars: 151127
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-23"
-  - name: "paperclipai/paperclip"
-    source: "github"
-    url: "https://github.com/paperclipai/paperclip"
-    summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:123782"
-    category: "open-source/updated"
-    tags:
-      - "acpx"
-      - "agent-orchestration"
-      - "agent-skills"
-      - "agentic-ai"
-      - "ai-agents"
-      - "ai-engineering"
-      - "ai-governance"
-      - "ai-tools"
-    stars: 123782
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-23"
-  - name: "infiniflow/ragflow"
-    source: "github"
-    url: "https://github.com/infiniflow/ragflow"
-    summary: "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:95805"
-    category: "open-source/updated"
-    tags:
-      - "agent-harness"
-      - "agent-native-database"
-      - "agentic-ai"
-      - "agentic-retrieval"
-      - "agentic-search"
-      - "ai"
-      - "ai-agents"
-      - "context-engine"
-    stars: 95805
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-23"
-  - name: "ccch1mneyyy/dsh-Go"
-    source: "github"
-    url: "https://github.com/ccch1mneyyy/dsh-Go"
-    summary: "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:70582"
-    category: "open-source/updated"
-    tags:
-      - "ai-agent"
-      - "android"
-      - "android-app"
-      - "coding-agent"
-      - "deepseek"
-      - "deepseek-harness"
-      - "dsh"
-      - "dsh-plugin"
-    stars: 70582
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-23"
+    captured_at: "2026-12-24"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

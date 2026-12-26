@@ -1,4 +1,4 @@
-generated_at: "2026-12-25T03:11:54+00:00"
+generated_at: "2026-12-26T03:06:23+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -11,30 +11,11 @@ sources:
     url: ""
     signal: "Threads, X, Discord, newsletters, private notes"
 candidates:
-  - name: "Sudhendra/pretrain-index"
-    source: "github"
-    url: "https://github.com/Sudhendra/pretrain-index"
-    summary: "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP"
-    reason: "new repo, topic:llm, created within 7d, stars:1798"
-    category: "open-source/fresh"
-    tags:
-      - "ai-agents"
-      - "cloudflare-pages"
-      - "foundation-models"
-      - "knowledge-base"
-      - "llm"
-      - "machine-learning"
-      - "mcp"
-      - "mcp-server"
-    stars: 1798
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-25"
   - name: "qybaihe/skyphone"
     source: "github"
     url: "https://github.com/qybaihe/skyphone"
     summary: "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text comm..."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:1095"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:1160"
     category: "open-source/fresh"
     tags:
       - "adb"
@@ -45,34 +26,15 @@ candidates:
       - "computer-use"
       - "desktop-app"
       - "ios"
-    stars: 1095
+    stars: 1160
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-25"
-  - name: "xingrui7878-crypto/LokoSpace-AI-Desktop"
-    source: "github"
-    url: "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
-    summary: "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins..."
-    reason: "new repo, topic:mcp, created within 7d, stars:947"
-    category: "open-source/fresh"
-    tags:
-      - "agent-framework"
-      - "agent-harness"
-      - "agent-orchestration"
-      - "agent-skills"
-      - "ai-agents"
-      - "ai-desktop"
-      - "ai-plugins"
-      - "claude-code"
-    stars: 947
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
   - name: "thom-heinrich/piratecontextprotocol"
     source: "github"
     url: "https://github.com/thom-heinrich/piratecontextprotocol"
     summary: "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over..."
-    reason: "new repo, topic:llm, created within 7d, stars:788"
+    reason: "new repo, topic:llm, created within 7d, stars:948"
     category: "open-source/fresh"
     tags:
       - "agent-to-agent"
@@ -83,28 +45,15 @@ candidates:
       - "mcp"
       - "model-context-protocol"
       - "multi-agent"
-    stars: 788
-    score: 86
+    stars: 948
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-25"
-  - name: "Upload your agent logs to accelerate open-source LLM research"
-    source: "hacker-news"
-    url: "https://commontraces.org/"
-    summary: "Upload your agent logs to accelerate open-source LLM research"
-    reason: "query:LLM agent, points:943, comments:269"
-    category: "discussion"
-    tags:
-      - "llm"
-      - "agent"
-    stars: 0
-    score: 85
-    verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
   - name: "erfanzar/inferrax"
     source: "github"
     url: "https://github.com/erfanzar/inferrax"
     summary: "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
-    reason: "new repo, topic:llm, created within 7d, stars:700"
+    reason: "new repo, topic:llm, created within 7d, stars:802"
     category: "open-source/fresh"
     tags:
       - "anthropic-api"
@@ -115,15 +64,47 @@ candidates:
       - "mlx"
       - "moe"
       - "openai-api"
-    stars: 700
-    score: 83
+    stars: 802
+    score: 87
     verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
+  - name: "ConnorAILaurent/PawMuse"
+    source: "github"
+    url: "https://github.com/ConnorAILaurent/PawMuse"
+    summary: "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:771"
+    category: "open-source/fresh"
+    tags:
+      - "3d-pet"
+      - "ai-agent"
+      - "ai-desktop-pet"
+      - "desktop-companion"
+      - "indie-app"
+      - "macos"
+      - "productivity"
+      - "tauri"
+    stars: 771
+    score: 85
+    verdict: "Watch"
+    captured_at: "2026-12-26"
+  - name: "Upload your agent logs to accelerate open-source LLM research"
+    source: "hacker-news"
+    url: "https://commontraces.org/"
+    summary: "Upload your agent logs to accelerate open-source LLM research"
+    reason: "query:LLM agent, points:944, comments:269"
+    category: "discussion"
+    tags:
+      - "llm"
+      - "agent"
+    stars: 0
+    score: 85
+    verdict: "Watch"
+    captured_at: "2026-12-26"
   - name: "zeeekh35k/deepseek-pojia"
     source: "github"
     url: "https://github.com/zeeekh35k/deepseek-pojia"
     summary: "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
-    reason: "new repo, topic:llm, created within 7d, stars:550"
+    reason: "new repo, topic:llm, created within 7d, stars:668"
     category: "open-source/fresh"
     tags:
       - "ai"
@@ -133,15 +114,15 @@ candidates:
       - "llm"
       - "plugin"
       - "prompt"
-    stars: 550
-    score: 77
+    stars: 668
+    score: 81
     verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
     summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:510024"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:510890"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -152,15 +133,15 @@ candidates:
       - "cpp"
       - "dsh-plugin"
       - "html"
-    stars: 510024
+    stars: 510890
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:276009"
+    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:276263"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -171,34 +152,34 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 276009
+    stars: 276263
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-25"
-  - name: "open-webui/open-webui"
+    captured_at: "2026-12-26"
+  - name: "ollama/ollama"
     source: "github"
-    url: "https://github.com/open-webui/open-webui"
-    summary: "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)"
-    reason: "major repo update, topic:rag, pushed within 7d, stars:161991"
+    url: "https://github.com/ollama/ollama"
+    summary: "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:191414"
     category: "open-source/updated"
     tags:
-      - "ai"
+      - "deepseek"
+      - "gemma"
+      - "glm"
+      - "go"
+      - "golang"
+      - "gpt-oss"
+      - "llama"
       - "llm"
-      - "llm-ui"
-      - "llm-webui"
-      - "llms"
-      - "mcp"
-      - "ollama"
-      - "ollama-webui"
-    stars: 161991
+    stars: 191414
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
   - name: "langflow-ai/langflow"
     source: "github"
     url: "https://github.com/langflow-ai/langflow"
     summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157481"
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157505"
     category: "open-source/updated"
     tags:
       - "agents"
@@ -207,29 +188,48 @@ candidates:
       - "large-language-models"
       - "multiagent"
       - "react-flow"
-    stars: 157481
+    stars: 157505
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-25"
-  - name: "thedotmack/claude-mem"
+    captured_at: "2026-12-26"
+  - name: "harry0703/MoneyPrinterTurbo"
     source: "github"
-    url: "https://github.com/thedotmack/claude-mem"
-    summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:124056"
+    url: "https://github.com/harry0703/MoneyPrinterTurbo"
+    summary: "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:150857"
     category: "open-source/updated"
     tags:
-      - "ai"
-      - "ai-agents"
-      - "ai-memory"
-      - "anthropic"
-      - "artificial-intelligence"
-      - "chromadb"
-      - "claude"
-      - "claude-agent-sdk"
-    stars: 124056
+      - "ai-video-generator"
+      - "content-creation"
+      - "ffmpeg"
+      - "instagram-reels"
+      - "llm"
+      - "python"
+      - "short-video"
+      - "subtitles"
+    stars: 150857
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-25"
+    captured_at: "2026-12-26"
+  - name: "tt-a1i/archify"
+    source: "github"
+    url: "https://github.com/tt-a1i/archify"
+    summary: "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Cl..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:114124"
+    category: "open-source/updated"
+    tags:
+      - "agent-skills"
+      - "ai-agents"
+      - "architecture-diagram"
+      - "claude-code"
+      - "claude-skills"
+      - "code-analysis"
+      - "codex"
+      - "coding-agents"
+    stars: 114124
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-26"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

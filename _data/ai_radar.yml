@@ -1,4 +1,4 @@
-generated_at: "2026-12-27T02:39:31+00:00"
+generated_at: "2026-12-28T02:55:07+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/context-dot-dev/blood-browser"
     summary: "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-    reason: "new repo, topic:mcp, created within 7d, stars:2167"
+    reason: "new repo, topic:mcp, created within 7d, stars:3374"
     category: "open-source/fresh"
     tags:
       - "automation"
@@ -26,15 +26,15 @@ candidates:
       - "mcp"
       - "playwright"
       - "puppeteer"
-    stars: 2167
+    stars: 3374
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
   - name: "erfanzar/inferrax"
     source: "github"
     url: "https://github.com/erfanzar/inferrax"
     summary: "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM"
-    reason: "new repo, topic:llm, created within 7d, stars:859"
+    reason: "new repo, topic:llm, created within 7d, stars:966"
     category: "open-source/fresh"
     tags:
       - "anthropic-api"
@@ -45,34 +45,34 @@ candidates:
       - "mlx"
       - "moe"
       - "openai-api"
-    stars: 859
-    score: 89
+    stars: 966
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
   - name: "ConnorAILaurent/PawMuse"
     source: "github"
     url: "https://github.com/ConnorAILaurent/PawMuse"
-    summary: "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:801"
+    summary: "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:804"
     category: "open-source/fresh"
     tags:
       - "3d-pet"
       - "ai-agent"
+      - "ai-companion"
       - "ai-desktop-pet"
       - "desktop-companion"
+      - "desktop-pet"
       - "indie-app"
-      - "macos"
-      - "productivity"
-      - "tauri"
-    stars: 801
+      - "local-first"
+    stars: 804
     score: 87
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
   - name: "Upload your agent logs to accelerate open-source LLM research"
     source: "hacker-news"
     url: "https://commontraces.org/"
     summary: "Upload your agent logs to accelerate open-source LLM research"
-    reason: "query:LLM agent, points:945, comments:269"
+    reason: "query:LLM agent, points:947, comments:270"
     category: "discussion"
     tags:
       - "llm"
@@ -80,12 +80,12 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
   - name: "zeeekh35k/deepseek-pojia"
     source: "github"
     url: "https://github.com/zeeekh35k/deepseek-pojia"
     summary: "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
-    reason: "new repo, topic:llm, created within 7d, stars:687"
+    reason: "new repo, topic:llm, created within 7d, stars:715"
     category: "open-source/fresh"
     tags:
       - "ai"
@@ -95,15 +95,15 @@ candidates:
       - "llm"
       - "plugin"
       - "prompt"
-    stars: 687
-    score: 82
+    stars: 715
+    score: 83
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
   - name: "OnlyTerp/TerpPilot"
     source: "github"
     url: "https://github.com/OnlyTerp/TerpPilot"
     summary: "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you."
-    reason: "new repo, topic:ai-agent, created within 7d, stars:602"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:665"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -114,15 +114,34 @@ candidates:
       - "llama-cpp"
       - "lm-studio"
       - "local-llm"
-    stars: 602
-    score: 79
+    stars: 665
+    score: 81
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
+  - name: "cscsearching/ai-api-price-calculator"
+    source: "github"
+    url: "https://github.com/cscsearching/ai-api-price-calculator"
+    summary: "中转站推荐与测评｜AI 中转站排行榜、API 中转站比价与离线费用计算器。Claude Code 和 Codex 中转站哪个好？按 GPT、Claude、Gemini、DeepSeek 查看中转站排名、可用率、首字延迟和 API 价格。结合 Token 消耗、缓存和重试成本，对比便宜中转站的实际费用。附中转站检测记录表与每月实测报告。"
+    reason: "new repo, topic:llm, created within 7d, stars:550"
+    category: "open-source/fresh"
+    tags:
+      - "ai-api"
+      - "api-price-comparison"
+      - "api-pricing"
+      - "api-proxy"
+      - "api-ranking"
+      - "api-relay"
+      - "claude"
+      - "claude-api"
+    stars: 550
+    score: 77
+    verdict: "Watch"
+    captured_at: "2026-12-28"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
     summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:511797"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:512822"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -133,15 +152,15 @@ candidates:
       - "cli"
       - "cpp"
       - "dsh-plugin"
-    stars: 511797
+    stars: 512822
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:276474"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:276720"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -152,86 +171,67 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 276474
+    stars: 276720
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-27"
-  - name: "n8n-io/n8n"
+    captured_at: "2026-12-28"
+  - name: "ollama/ollama"
     source: "github"
-    url: "https://github.com/n8n-io/n8n"
-    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:215678"
+    url: "https://github.com/ollama/ollama"
+    summary: "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:191646"
     category: "open-source/updated"
     tags:
-      - "ai"
-      - "apis"
-      - "automation"
-      - "cli"
-      - "data-flow"
-      - "development"
-      - "integration-framework"
-      - "integrations"
-    stars: 215678
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-27"
-  - name: "harry0703/MoneyPrinterTurbo"
-    source: "github"
-    url: "https://github.com/harry0703/MoneyPrinterTurbo"
-    summary: "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow."
-    reason: "major repo update, topic:llm, pushed within 7d, stars:150959"
-    category: "open-source/updated"
-    tags:
-      - "ai-video-generator"
-      - "content-creation"
-      - "ffmpeg"
-      - "instagram-reels"
+      - "deepseek"
+      - "gemma"
+      - "glm"
+      - "go"
+      - "golang"
+      - "gpt-oss"
+      - "llama"
       - "llm"
-      - "python"
-      - "short-video"
-      - "subtitles"
-    stars: 150959
+    stars: 191646
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-27"
-  - name: "paperclipai/paperclip"
+    captured_at: "2026-12-28"
+  - name: "langgenius/dify"
     source: "github"
-    url: "https://github.com/paperclipai/paperclip"
-    summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:124607"
+    url: "https://github.com/langgenius/dify"
+    summary: "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:163843"
     category: "open-source/updated"
     tags:
-      - "acpx"
-      - "agent-orchestration"
-      - "agent-skills"
+      - "agent"
       - "agentic-ai"
-      - "ai-agents"
-      - "ai-engineering"
-      - "ai-governance"
-      - "ai-tools"
-    stars: 124607
+      - "agentic-framework"
+      - "agentic-workflow"
+      - "ai"
+      - "automation"
+      - "claude"
+      - "deepseek"
+    stars: 163843
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-27"
-  - name: "thedotmack/claude-mem"
+    captured_at: "2026-12-28"
+  - name: "infiniflow/ragflow"
     source: "github"
-    url: "https://github.com/thedotmack/claude-mem"
-    summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:124253"
+    url: "https://github.com/infiniflow/ragflow"
+    summary: "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure."
+    reason: "major repo update, topic:rag, pushed within 7d, stars:95969"
     category: "open-source/updated"
     tags:
+      - "agent-harness"
+      - "agent-native-database"
+      - "agentic-ai"
+      - "agentic-retrieval"
+      - "agentic-search"
       - "ai"
       - "ai-agents"
-      - "ai-memory"
-      - "anthropic"
-      - "artificial-intelligence"
-      - "chromadb"
-      - "claude"
-      - "claude-agent-sdk"
-    stars: 124253
+      - "context-engine"
+    stars: 95969
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-27"
+    captured_at: "2026-12-28"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

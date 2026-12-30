@@ -1,4 +1,4 @@
-generated_at: "2026-12-29T04:41:45+00:00"
+generated_at: "2026-12-30T03:33:29+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/context-dot-dev/blood-browser"
     summary: "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-    reason: "new repo, topic:mcp, created within 7d, stars:4383"
+    reason: "new repo, topic:mcp, created within 7d, stars:5007"
     category: "open-source/fresh"
     tags:
       - "automation"
@@ -26,52 +26,34 @@ candidates:
       - "mcp"
       - "playwright"
       - "puppeteer"
-    stars: 4383
+    stars: 5007
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-29"
-  - name: "zeeekh35k/deepseek-pojia"
+    captured_at: "2026-12-30"
+  - name: "andrew-babo/gflow4ai"
     source: "github"
-    url: "https://github.com/zeeekh35k/deepseek-pojia"
-    summary: "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。"
-    reason: "new repo, topic:llm, created within 7d, stars:961"
+    url: "https://github.com/andrew-babo/gflow4ai"
+    summary: "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+    reason: "new repo, topic:mcp, created within 7d, stars:2088"
     category: "open-source/fresh"
     tags:
-      - "ai"
-      - "deepseek"
-      - "dsh"
-      - "jailbreak"
-      - "llm"
-      - "plugin"
-      - "prompt"
-    stars: 961
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-29"
-  - name: "sherwinvishesh/bungee"
-    source: "github"
-    url: "https://github.com/sherwinvishesh/bungee"
-    summary: "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back."
-    reason: "new repo, topic:llm, created within 7d, stars:695"
-    category: "open-source/fresh"
-    tags:
-      - "accessibility"
-      - "ai-agent"
       - "ai-agents"
-      - "anthropic"
-      - "automation"
-      - "claude-code"
-      - "codex"
-      - "computer-use"
-    stars: 695
-    score: 82
+      - "chatgpt"
+      - "claude"
+      - "cursor"
+      - "desktop-app"
+      - "electron"
+      - "google-flow"
+      - "image-generation"
+    stars: 2088
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
   - name: "AliSharjeell/BUADive"
     source: "github"
     url: "https://github.com/AliSharjeell/BUADive"
     summary: "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:680"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:1028"
     category: "open-source/fresh"
     tags:
       - "ai-agent"
@@ -82,15 +64,15 @@ candidates:
       - "rust"
       - "speech-recognition"
       - "ui-automation"
-    stars: 680
-    score: 82
+    stars: 1028
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
   - name: "farrashaykar/not-just-x"
     source: "github"
     url: "https://github.com/farrashaykar/not-just-x"
     summary: "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required."
-    reason: "new repo, topic:mcp, created within 7d, stars:638"
+    reason: "new repo, topic:mcp, created within 7d, stars:662"
     category: "open-source/fresh"
     tags:
       - "agent-skills"
@@ -101,32 +83,15 @@ candidates:
       - "claude-skills"
       - "developer-tools"
       - "humanizer"
-    stars: 638
-    score: 80
+    stars: 662
+    score: 81
     verdict: "Watch"
-    captured_at: "2026-12-29"
-  - name: "hawerjamon/gpt-pojia"
-    source: "github"
-    url: "https://github.com/hawerjamon/gpt-pojia"
-    summary: "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。"
-    reason: "new repo, topic:llm, created within 7d, stars:583"
-    category: "open-source/fresh"
-    tags:
-      - "ai"
-      - "gpt"
-      - "jailbreak"
-      - "llm"
-      - "prompt"
-      - "prompt-engineering"
-    stars: 583
-    score: 78
-    verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
   - name: "morluto/rea"
     source: "github"
     url: "https://github.com/morluto/rea"
     summary: "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:514362"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:515860"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -137,15 +102,15 @@ candidates:
       - "cli"
       - "cpp"
       - "dsh-plugin"
-    stars: 514362
+    stars: 515860
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:277034"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:277602"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -156,32 +121,15 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 277034
+    stars: 277602
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-29"
-  - name: "langflow-ai/langflow"
-    source: "github"
-    url: "https://github.com/langflow-ai/langflow"
-    summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
-    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157573"
-    category: "open-source/updated"
-    tags:
-      - "agents"
-      - "chatgpt"
-      - "generative-ai"
-      - "large-language-models"
-      - "multiagent"
-      - "react-flow"
-    stars: 157573
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
   - name: "paperclipai/paperclip"
     source: "github"
     url: "https://github.com/paperclipai/paperclip"
     summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:125063"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:125335"
     category: "open-source/updated"
     tags:
       - "acpx"
@@ -192,15 +140,15 @@ candidates:
       - "ai-engineering"
       - "ai-governance"
       - "ai-tools"
-    stars: 125063
+    stars: 125335
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
   - name: "thedotmack/claude-mem"
     source: "github"
     url: "https://github.com/thedotmack/claude-mem"
     summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:124462"
+    reason: "major repo update, topic:rag, pushed within 7d, stars:124578"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -211,29 +159,86 @@ candidates:
       - "chromadb"
       - "claude"
       - "claude-agent-sdk"
-    stars: 124462
+    stars: 124578
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-29"
-  - name: "vllm-project/vllm"
+    captured_at: "2026-12-30"
+  - name: "heygen-com/hyperframes"
     source: "github"
-    url: "https://github.com/vllm-project/vllm"
-    summary: "A high-throughput and memory-efficient inference and serving engine for LLMs"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:99789"
+    url: "https://github.com/heygen-com/hyperframes"
+    summary: "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:116449"
     category: "open-source/updated"
     tags:
-      - "amd"
-      - "blackwell"
-      - "cuda"
-      - "deepseek"
-      - "deepseek-v3"
-      - "gpt"
-      - "gpt-oss"
-      - "inference"
-    stars: 99789
+      - "agent-skills"
+      - "ai"
+      - "ai-agents"
+      - "ai-video"
+      - "ai-video-editor"
+      - "animation"
+      - "claude-code"
+      - "ffmpeg"
+    stars: 116449
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-29"
+    captured_at: "2026-12-30"
+  - name: "career-ops-hq/career-ops"
+    source: "github"
+    url: "https://github.com/career-ops-hq/career-ops"
+    summary: "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your..."
+    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:91611"
+    category: "open-source/updated"
+    tags:
+      - "agent-skills"
+      - "ai-agent"
+      - "ai-job-search"
+      - "ats"
+      - "career-ops"
+      - "claude-code"
+      - "claude-code-plugin"
+      - "claude-plugin"
+    stars: 91611
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-30"
+  - name: "bytedance/deer-flow"
+    source: "github"
+    url: "https://github.com/bytedance/deer-flow"
+    summary: "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles..."
+    reason: "major repo update, topic:llm, pushed within 7d, stars:87521"
+    category: "open-source/updated"
+    tags:
+      - "agent"
+      - "agentic"
+      - "agentic-framework"
+      - "agentic-workflow"
+      - "ai"
+      - "ai-agents"
+      - "deep-research"
+      - "harness"
+    stars: 87521
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-30"
+  - name: "lobehub/lobehub"
+    source: "github"
+    url: "https://github.com/lobehub/lobehub"
+    summary: "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:87012"
+    category: "open-source/updated"
+    tags:
+      - "agent"
+      - "agent-collaboration"
+      - "agent-harness"
+      - "loop-engineering"
+      - "mcp"
+      - "personal-assistant"
+      - "proactive-agent"
+      - "skills"
+    stars: 87012
+    score: 75
+    verdict: "Watch"
+    captured_at: "2026-12-30"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

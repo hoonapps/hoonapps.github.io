@@ -1,4 +1,4 @@
-generated_at: "2026-12-31T03:44:04+00:00"
+generated_at: "2027-01-01T03:50:38+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -11,30 +11,11 @@ sources:
     url: ""
     signal: "Threads, X, Discord, newsletters, private notes"
 candidates:
-  - name: "context-dot-dev/blood-browser"
-    source: "github"
-    url: "https://github.com/context-dot-dev/blood-browser"
-    summary: "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
-    reason: "new repo, topic:mcp, created within 7d, stars:5577"
-    category: "open-source/fresh"
-    tags:
-      - "automation"
-      - "blood"
-      - "browser"
-      - "cdp"
-      - "headless-browser"
-      - "mcp"
-      - "playwright"
-      - "puppeteer"
-    stars: 5577
-    score: 90
-    verdict: "Watch"
-    captured_at: "2026-12-31"
   - name: "andrew-babo/gflow4ai"
     source: "github"
     url: "https://github.com/andrew-babo/gflow4ai"
     summary: "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
-    reason: "new repo, topic:mcp, created within 7d, stars:2128"
+    reason: "new repo, topic:mcp, created within 7d, stars:2159"
     category: "open-source/fresh"
     tags:
       - "ai-agents"
@@ -45,16 +26,16 @@ candidates:
       - "electron"
       - "google-flow"
       - "image-generation"
-    stars: 2128
+    stars: 2159
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
   - name: "AliSharjeell/BUADive"
     source: "github"
     url: "https://github.com/AliSharjeell/BUADive"
     summary: "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:1322"
-    category: "open-source/fresh"
+    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:1458"
+    category: "open-source/updated"
     tags:
       - "ai-agent"
       - "computer-use"
@@ -64,28 +45,15 @@ candidates:
       - "rust"
       - "speech-recognition"
       - "ui-automation"
-    stars: 1322
+    stars: 1458
     score: 90
     verdict: "Watch"
-    captured_at: "2026-12-31"
-  - name: "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
-    source: "hacker-news"
-    url: "https://github.com/colombo-77/trapman"
-    summary: "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
-    reason: "query:LLM agent, points:191, comments:52"
-    category: "discussion"
-    tags:
-      - "llm"
-      - "agent"
-    stars: 0
-    score: 82
-    verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
   - name: "farrashaykar/not-just-x"
     source: "github"
     url: "https://github.com/farrashaykar/not-just-x"
-    summary: "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required."
-    reason: "new repo, topic:mcp, created within 7d, stars:666"
+    summary: "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No f..."
+    reason: "new repo, topic:mcp, created within 7d, stars:1176"
     category: "open-source/fresh"
     tags:
       - "agent-skills"
@@ -94,17 +62,49 @@ candidates:
       - "chinese"
       - "claude-code-plugin"
       - "claude-skills"
+      - "code-quality"
       - "developer-tools"
-      - "humanizer"
-    stars: 666
-    score: 81
+    stars: 1176
+    score: 90
     verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
+  - name: "anomalyco/bleed"
+    source: "github"
+    url: "https://github.com/anomalyco/bleed"
+    summary: "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
+    reason: "new repo, topic:mcp, created within 7d, stars:1137"
+    category: "open-source/fresh"
+    tags:
+      - "blood"
+      - "design-tool"
+      - "graphics-editor"
+      - "local-first"
+      - "mcp"
+      - "photo-editor"
+      - "webassembly"
+      - "webgpu"
+    stars: 1137
+    score: 90
+    verdict: "Watch"
+    captured_at: "2027-01-01"
+  - name: "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+    source: "hacker-news"
+    url: "https://github.com/colombo-77/trapman"
+    summary: "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+    reason: "query:LLM agent, points:201, comments:60"
+    category: "discussion"
+    tags:
+      - "llm"
+      - "agent"
+    stars: 0
+    score: 85
+    verdict: "Watch"
+    captured_at: "2027-01-01"
   - name: "every-app/openhawk"
     source: "github"
     url: "https://github.com/every-app/openhawk"
     summary: "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source."
-    reason: "new repo, topic:mcp, created within 7d, stars:628"
+    reason: "new repo, topic:mcp, created within 7d, stars:676"
     category: "open-source/fresh"
     tags:
       - "analytics"
@@ -115,15 +115,15 @@ candidates:
       - "product-analytics"
       - "self-hosted"
       - "session-replay"
-    stars: 628
-    score: 80
+    stars: 676
+    score: 82
     verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
   - name: "paipiange2/easygame"
     source: "github"
     url: "https://github.com/paipiange2/easygame"
     summary: "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:535"
+    reason: "new repo, topic:ai-agent, created within 7d, stars:578"
     category: "open-source/fresh"
     tags:
       - "agent-skill"
@@ -134,15 +134,34 @@ candidates:
       - "douyin"
       - "html5-game"
       - "minigame"
+    stars: 578
+    score: 78
+    verdict: "Watch"
+    captured_at: "2027-01-01"
+  - name: "abedelez/assemblium"
+    source: "github"
+    url: "https://github.com/abedelez/assemblium"
+    summary: "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-to..."
+    reason: "new repo, topic:mcp, created within 7d, stars:535"
+    category: "open-source/fresh"
+    tags:
+      - "assembly"
+      - "browser-engine"
+      - "headless-browser"
+      - "http3"
+      - "jit-compiler"
+      - "mcp"
+      - "nasm"
+      - "playwright"
     stars: 535
     score: 76
     verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:278314"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:278602"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -153,34 +172,34 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 278314
+    stars: 278602
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-31"
-  - name: "n8n-io/n8n"
+    captured_at: "2027-01-01"
+  - name: "farion1231/cc-switch"
     source: "github"
-    url: "https://github.com/n8n-io/n8n"
-    summary: "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:216092"
+    url: "https://github.com/farion1231/cc-switch"
+    summary: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:165557"
     category: "open-source/updated"
     tags:
-      - "ai"
-      - "apis"
-      - "automation"
-      - "cli"
-      - "data-flow"
-      - "development"
-      - "integration-framework"
-      - "integrations"
-    stars: 216092
+      - "ai-tools"
+      - "claude-code"
+      - "codex"
+      - "deepseek-harness"
+      - "desktop-app"
+      - "grok"
+      - "grokbuild"
+      - "hermes"
+    stars: 165557
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
   - name: "paperclipai/paperclip"
     source: "github"
     url: "https://github.com/paperclipai/paperclip"
     summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:125757"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:125978"
     category: "open-source/updated"
     tags:
       - "acpx"
@@ -191,48 +210,29 @@ candidates:
       - "ai-engineering"
       - "ai-governance"
       - "ai-tools"
-    stars: 125757
+    stars: 125978
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-31"
-  - name: "thedotmack/claude-mem"
+    captured_at: "2027-01-01"
+  - name: "heygen-com/hyperframes"
     source: "github"
-    url: "https://github.com/thedotmack/claude-mem"
-    summary: "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future se..."
-    reason: "major repo update, topic:rag, pushed within 7d, stars:124693"
+    url: "https://github.com/heygen-com/hyperframes"
+    summary: "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:117685"
     category: "open-source/updated"
     tags:
+      - "agent-skills"
       - "ai"
       - "ai-agents"
-      - "ai-memory"
-      - "anthropic"
-      - "artificial-intelligence"
-      - "chromadb"
-      - "claude"
-      - "claude-agent-sdk"
-    stars: 124693
+      - "ai-video"
+      - "ai-video-editor"
+      - "animation"
+      - "claude-code"
+      - "ffmpeg"
+    stars: 117685
     score: 75
     verdict: "Watch"
-    captured_at: "2026-12-31"
-  - name: "vllm-project/vllm"
-    source: "github"
-    url: "https://github.com/vllm-project/vllm"
-    summary: "A high-throughput and memory-efficient inference and serving engine for LLMs"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:99929"
-    category: "open-source/updated"
-    tags:
-      - "amd"
-      - "blackwell"
-      - "cuda"
-      - "deepseek"
-      - "deepseek-v3"
-      - "gpt"
-      - "gpt-oss"
-      - "inference"
-    stars: 99929
-    score: 75
-    verdict: "Watch"
-    captured_at: "2026-12-31"
+    captured_at: "2027-01-01"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""

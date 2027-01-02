@@ -1,4 +1,4 @@
-generated_at: "2027-01-01T03:50:38+00:00"
+generated_at: "2027-01-02T03:31:48+00:00"
 window_days: 7
 sources:
   - name: "GitHub Search"
@@ -15,7 +15,7 @@ candidates:
     source: "github"
     url: "https://github.com/andrew-babo/gflow4ai"
     summary: "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
-    reason: "new repo, topic:mcp, created within 7d, stars:2159"
+    reason: "new repo, topic:mcp, created within 7d, stars:2178"
     category: "open-source/fresh"
     tags:
       - "ai-agents"
@@ -26,53 +26,15 @@ candidates:
       - "electron"
       - "google-flow"
       - "image-generation"
-    stars: 2159
+    stars: 2178
     score: 90
     verdict: "Watch"
-    captured_at: "2027-01-01"
-  - name: "AliSharjeell/BUADive"
-    source: "github"
-    url: "https://github.com/AliSharjeell/BUADive"
-    summary: "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task"
-    reason: "major repo update, topic:ai-agent, pushed within 7d, stars:1458"
-    category: "open-source/updated"
-    tags:
-      - "ai-agent"
-      - "computer-use"
-      - "computer-vision"
-      - "desktop-automation"
-      - "local-first"
-      - "rust"
-      - "speech-recognition"
-      - "ui-automation"
-    stars: 1458
-    score: 90
-    verdict: "Watch"
-    captured_at: "2027-01-01"
-  - name: "farrashaykar/not-just-x"
-    source: "github"
-    url: "https://github.com/farrashaykar/not-just-x"
-    summary: "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No f..."
-    reason: "new repo, topic:mcp, created within 7d, stars:1176"
-    category: "open-source/fresh"
-    tags:
-      - "agent-skills"
-      - "ai-writing"
-      - "anti-slop"
-      - "chinese"
-      - "claude-code-plugin"
-      - "claude-skills"
-      - "code-quality"
-      - "developer-tools"
-    stars: 1176
-    score: 90
-    verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
   - name: "anomalyco/bleed"
     source: "github"
     url: "https://github.com/anomalyco/bleed"
     summary: "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account."
-    reason: "new repo, topic:mcp, created within 7d, stars:1137"
+    reason: "new repo, topic:mcp, created within 7d, stars:2152"
     category: "open-source/fresh"
     tags:
       - "blood"
@@ -83,15 +45,34 @@ candidates:
       - "photo-editor"
       - "webassembly"
       - "webgpu"
-    stars: 1137
+    stars: 2152
     score: 90
     verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
+  - name: "farrashaykar/not-just-x"
+    source: "github"
+    url: "https://github.com/farrashaykar/not-just-x"
+    summary: "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No f..."
+    reason: "new repo, topic:mcp, created within 7d, stars:1207"
+    category: "open-source/fresh"
+    tags:
+      - "agent-skills"
+      - "ai-writing"
+      - "anti-slop"
+      - "chinese"
+      - "claude-code-plugin"
+      - "claude-skills"
+      - "code-quality"
+      - "developer-tools"
+    stars: 1207
+    score: 90
+    verdict: "Watch"
+    captured_at: "2027-01-02"
   - name: "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
     source: "hacker-news"
     url: "https://github.com/colombo-77/trapman"
     summary: "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
-    reason: "query:LLM agent, points:201, comments:60"
+    reason: "query:LLM agent, points:205, comments:63"
     category: "discussion"
     tags:
       - "llm"
@@ -99,12 +80,26 @@ candidates:
     stars: 0
     score: 85
     verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
+  - name: "Ask HN: What tools are you using to avoid AI lock in?"
+    source: "hacker-news"
+    url: "https://news.ycombinator.com/item?id=51147014"
+    summary: "Ask HN: What tools are you using to avoid AI lock in?"
+    reason: "query:AI coding tool, points:346, comments:321"
+    category: "discussion"
+    tags:
+      - "ai"
+      - "coding"
+      - "tool"
+    stars: 0
+    score: 85
+    verdict: "Watch"
+    captured_at: "2027-01-02"
   - name: "every-app/openhawk"
     source: "github"
     url: "https://github.com/every-app/openhawk"
     summary: "The PostHog alternative that's 10x cheaper, 10x easier to self-host, and 100% open source."
-    reason: "new repo, topic:mcp, created within 7d, stars:676"
+    reason: "new repo, topic:mcp, created within 7d, stars:723"
     category: "open-source/fresh"
     tags:
       - "analytics"
@@ -115,34 +110,15 @@ candidates:
       - "product-analytics"
       - "self-hosted"
       - "session-replay"
-    stars: 676
-    score: 82
+    stars: 723
+    score: 83
     verdict: "Watch"
-    captured_at: "2027-01-01"
-  - name: "paipiange2/easygame"
-    source: "github"
-    url: "https://github.com/paipiange2/easygame"
-    summary: "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms"
-    reason: "new repo, topic:ai-agent, created within 7d, stars:578"
-    category: "open-source/fresh"
-    tags:
-      - "agent-skill"
-      - "ai-agent"
-      - "bilibili"
-      - "claude-code"
-      - "codex"
-      - "douyin"
-      - "html5-game"
-      - "minigame"
-    stars: 578
-    score: 78
-    verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
   - name: "abedelez/assemblium"
     source: "github"
     url: "https://github.com/abedelez/assemblium"
     summary: "A full modern web & AI-agent browser in < 1 MB of pure x86-64 NASM assembly (0 libc, 0 external libs): PQ TLS 1.3 + HTTP/3, H.264 Main/AAC-LC/MSE, Shadow DOM, Set-of-Mark, 10-to..."
-    reason: "new repo, topic:mcp, created within 7d, stars:535"
+    reason: "new repo, topic:mcp, created within 7d, stars:600"
     category: "open-source/fresh"
     tags:
       - "assembly"
@@ -153,15 +129,34 @@ candidates:
       - "mcp"
       - "nasm"
       - "playwright"
-    stars: 535
-    score: 76
+    stars: 600
+    score: 79
     verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
+  - name: "marcohildebrandmh-ops/booca-all-sports"
+    source: "github"
+    url: "https://github.com/marcohildebrandmh-ops/booca-all-sports"
+    summary: "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (M..."
+    reason: "new repo, topic:mcp, created within 7d, stars:550"
+    category: "open-source/fresh"
+    tags:
+      - "3d"
+      - "anatomy"
+      - "animation"
+      - "biomechanics"
+      - "claude-code"
+      - "fitness"
+      - "gamedev"
+      - "mcp"
+    stars: 550
+    score: 77
+    verdict: "Watch"
+    captured_at: "2027-01-02"
   - name: "NousResearch/hermes-agent"
     source: "github"
     url: "https://github.com/NousResearch/hermes-agent"
     summary: "The agent that grows with you"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:278602"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:278834"
     category: "open-source/updated"
     tags:
       - "ai"
@@ -172,34 +167,32 @@ candidates:
       - "claude"
       - "claude-code"
       - "codex"
-    stars: 278602
+    stars: 278834
     score: 75
     verdict: "Watch"
-    captured_at: "2027-01-01"
-  - name: "farion1231/cc-switch"
+    captured_at: "2027-01-02"
+  - name: "langflow-ai/langflow"
     source: "github"
-    url: "https://github.com/farion1231/cc-switch"
-    summary: "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io"
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:165557"
+    url: "https://github.com/langflow-ai/langflow"
+    summary: "Langflow is a powerful tool for building and deploying AI-powered agents and workflows."
+    reason: "major repo update, topic:generative-ai, pushed within 7d, stars:157631"
     category: "open-source/updated"
     tags:
-      - "ai-tools"
-      - "claude-code"
-      - "codex"
-      - "deepseek-harness"
-      - "desktop-app"
-      - "grok"
-      - "grokbuild"
-      - "hermes"
-    stars: 165557
+      - "agents"
+      - "chatgpt"
+      - "generative-ai"
+      - "large-language-models"
+      - "multiagent"
+      - "react-flow"
+    stars: 157631
     score: 75
     verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
   - name: "paperclipai/paperclip"
     source: "github"
     url: "https://github.com/paperclipai/paperclip"
     summary: "The open-source app everyone uses to manage agents at work"
-    reason: "major repo update, topic:llm, pushed within 7d, stars:125978"
+    reason: "major repo update, topic:llm, pushed within 7d, stars:126258"
     category: "open-source/updated"
     tags:
       - "acpx"
@@ -210,15 +203,15 @@ candidates:
       - "ai-engineering"
       - "ai-governance"
       - "ai-tools"
-    stars: 125978
+    stars: 126258
     score: 75
     verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
   - name: "heygen-com/hyperframes"
     source: "github"
     url: "https://github.com/heygen-com/hyperframes"
     summary: "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
-    reason: "major repo update, topic:mcp, pushed within 7d, stars:117685"
+    reason: "major repo update, topic:mcp, pushed within 7d, stars:118299"
     category: "open-source/updated"
     tags:
       - "agent-skills"
@@ -229,10 +222,10 @@ candidates:
       - "animation"
       - "claude-code"
       - "ffmpeg"
-    stars: 117685
+    stars: 118299
     score: 75
     verdict: "Watch"
-    captured_at: "2027-01-01"
+    captured_at: "2027-01-02"
 manual_inbox:
   - title: "Threads에서 본 AI 도구"
     url: ""
